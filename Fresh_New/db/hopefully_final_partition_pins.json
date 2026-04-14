@@ -1,0 +1,145 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "columns_export[0]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[1]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[2]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[3]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[4]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[5]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[6]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[7]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[8]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[9]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[10]",
+					"strict" : false
+				},
+				{
+					"name" : "columns_export[11]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_pins_export[0]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_pins_export[1]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_pins_export[2]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_pins_export[3]",
+					"strict" : false
+				},
+				{
+					"name" : "rest_pins_export[0]",
+					"strict" : false
+				},
+				{
+					"name" : "rest_pins_export[1]",
+					"strict" : false
+				},
+				{
+					"name" : "rest_pins_export[2]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[0]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[1]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[2]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[3]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[4]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[5]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[6]",
+					"strict" : false
+				},
+				{
+					"name" : "rows_export[7]",
+					"strict" : false
+				},
+				{
+					"name" : "clk_clk",
+					"strict" : false
+				},
+				{
+					"name" : "direction_buttons_export[0]",
+					"strict" : false
+				},
+				{
+					"name" : "reset_button_export",
+					"strict" : false
+				},
+				{
+					"name" : "direction_buttons_export[1]",
+					"strict" : false
+				},
+				{
+					"name" : "direction_buttons_export[2]",
+					"strict" : false
+				},
+				{
+					"name" : "direction_buttons_export[3]",
+					"strict" : false
+				},
+				{
+					"name" : "reset_reset_n",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

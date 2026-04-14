@@ -1,0 +1,3641 @@
+
+lcd_snakee.elf:     file format elf32-littlenios2
+lcd_snakee.elf
+architecture: nios2:r1, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00008020
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00008000 paddr 0x00008000 align 2**12
+         filesz 0x00000020 memsz 0x00000020 flags r-x
+    LOAD off    0x00001020 vaddr 0x00008020 paddr 0x00008020 align 2**12
+         filesz 0x000020d8 memsz 0x000020d8 flags r-x
+    LOAD off    0x000030f8 vaddr 0x0000a0f8 paddr 0x0000a1f4 align 2**12
+         filesz 0x000000fc memsz 0x000000fc flags rw-
+    LOAD off    0x000032f0 vaddr 0x0000a2f0 paddr 0x0000a2f0 align 2**12
+         filesz 0x00000000 memsz 0x000000f0 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .entry        00000020  00008000  00008000  00001000  2**5
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .exceptions   00000000  00008020  00008020  000031f4  2**0
+                  CONTENTS
+  2 .text         00001eb4  00008020  00008020  00001020  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       00000224  00009ed4  00009ed4  00002ed4  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .rwdata       000000fc  0000a0f8  0000a1f4  000030f8  2**2
+                  CONTENTS, ALLOC, LOAD, DATA, SMALL_DATA
+  5 .bss          000000f0  0000a2f0  0000a2f0  000032f0  2**2
+                  ALLOC, SMALL_DATA
+  6 .onchip_memory2_0 00000000  0000a3e0  0000a3e0  000031f4  2**0
+                  CONTENTS
+  7 .comment      00000023  00000000  00000000  000031f4  2**0
+                  CONTENTS, READONLY
+  8 .debug_aranges 00000370  00000000  00000000  00003218  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_info   00006486  00000000  00000000  00003588  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_abbrev 00001ef9  00000000  00000000  00009a0e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_line   0000243a  00000000  00000000  0000b907  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_frame  0000068c  00000000  00000000  0000dd44  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    0000136c  00000000  00000000  0000e3d0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_loc    000028b5  00000000  00000000  0000f73c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_alt_sim_info 00000010  00000000  00000000  00011ff4  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .debug_ranges 00000508  00000000  00000000  00012008  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 17 .thread_model 00000003  00000000  00000000  00013a22  2**0
+                  CONTENTS, READONLY
+ 18 .cpu          0000000c  00000000  00000000  00013a25  2**0
+                  CONTENTS, READONLY
+ 19 .qsys         00000001  00000000  00000000  00013a31  2**0
+                  CONTENTS, READONLY
+ 20 .simulation_enabled 00000001  00000000  00000000  00013a32  2**0
+                  CONTENTS, READONLY
+ 21 .sysid_hash   00000004  00000000  00000000  00013a33  2**0
+                  CONTENTS, READONLY
+ 22 .sysid_base   00000004  00000000  00000000  00013a37  2**0
+                  CONTENTS, READONLY
+ 23 .sysid_time   00000004  00000000  00000000  00013a3b  2**0
+                  CONTENTS, READONLY
+ 24 .stderr_dev   0000000b  00000000  00000000  00013a3f  2**0
+                  CONTENTS, READONLY
+ 25 .stdin_dev    0000000b  00000000  00000000  00013a4a  2**0
+                  CONTENTS, READONLY
+ 26 .stdout_dev   0000000b  00000000  00000000  00013a55  2**0
+                  CONTENTS, READONLY
+ 27 .sopc_system_name 00000008  00000000  00000000  00013a60  2**0
+                  CONTENTS, READONLY
+ 28 .quartus_project_dir 00000046  00000000  00000000  00013a68  2**0
+                  CONTENTS, READONLY
+ 29 .jdi          00004e65  00000000  00000000  00013aae  2**0
+                  CONTENTS, READONLY
+ 30 .sopcinfo     0005a54f  00000000  00000000  00018913  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+00008000 l    d  .entry	00000000 .entry
+00008020 l    d  .exceptions	00000000 .exceptions
+00008020 l    d  .text	00000000 .text
+00009ed4 l    d  .rodata	00000000 .rodata
+0000a0f8 l    d  .rwdata	00000000 .rwdata
+0000a2f0 l    d  .bss	00000000 .bss
+0000a3e0 l    d  .onchip_memory2_0	00000000 .onchip_memory2_0
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_alt_sim_info	00000000 .debug_alt_sim_info
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 ../lcd_snakee_bsp//obj/HAL/src/crt0.o
+00008058 l       .text	00000000 alt_after_alt_main
+00000000 l    df *ABS*	00000000 hello_world_small.c
+0000805c l     F .text	00000028 short_delay
+00008084 l     F .text	0000006c check_collision
+0000a1de l     O .rwdata	00000002 snake_len
+0000a320 l     O .bss	000000c0 snake
+000080f0 l     F .text	000000a8 spawn_food
+0000a1d8 l     O .rwdata	00000004 seed.2643
+0000a2fb l     O .bss	00000002 food
+00008198 l     F .text	000000a0 init_game
+0000a2fa l     O .bss	00000001 dir
+0000a2f9 l     O .bss	00000001 next_dir
+0000a2f4 l     O .bss	00000004 move_counter
+0000a2f0 l     O .bss	00000001 game_over
+00008238 l     F .text	000000b4 multiplex_display
+0000a2f8 l     O .bss	00000001 current_row
+0000a310 l     O .bss	00000010 frame_buffer
+000082ec l     F .text	000000b8 draw_game
+0000a1dc l     O .rwdata	00000001 last_button_state.2678
+00000000 l    df *ABS*	00000000 lcd.c
+00008880 l     F .text	000000a0 lcd_send_byte
+0000a1e0 l     O .rwdata	00000001 lcd_state
+00008920 l     F .text	00000070 lcd_cmd
+00000000 l    df *ABS*	00000000 lib2-divmod.c
+00000000 l    df *ABS*	00000000 lib2-mul.c
+00000000 l    df *ABS*	00000000 printf.c
+00000000 l    df *ABS*	00000000 puts.c
+00000000 l    df *ABS*	00000000 sprintf.c
+00000000 l    df *ABS*	00000000 strlen.c
+00000000 l    df *ABS*	00000000 vfprintf.c
+00008f80 l     F .text	0000006c print_repeat
+00000000 l    df *ABS*	00000000 vfprintf.c
+00009534 l     F .text	0000006c print_repeat
+00000000 l    df *ABS*	00000000 fvwrite_small_dev.c
+00000000 l    df *ABS*	00000000 fvwrite_small_str.c
+00000000 l    df *ABS*	00000000 impure.c
+0000a0f8 l     O .rwdata	000000e0 impure_data
+00000000 l    df *ABS*	00000000 memmove.c
+00000000 l    df *ABS*	00000000 writer.c
+00000000 l    df *ABS*	00000000 int_errno.c
+00000000 l    df *ABS*	00000000 alt_load.c
+00000000 l    df *ABS*	00000000 alt_main.c
+00000000 l    df *ABS*	00000000 alt_write.c
+00000000 l    df *ABS*	00000000 alt_sys_init.c
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_write.c
+00000000 l    df *ABS*	00000000 alt_dcache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_errno.c
+00000000 l    df *ABS*	00000000 alt_icache_flush_all.c
+00000000 l    df *ABS*	00000000 altera_nios2_gen2_irq.c
+00009de0 g     F .text	0000002c alt_main
+00008df4 g     F .text	00000080 _puts_r
+0000a1f4 g       *ABS*	00000000 __flash_rwdata_start
+00008da8 g     F .text	0000004c printf
+00009c48 g     F .text	00000060 memmove
+00009ecc g     F .text	00000008 altera_nios2_gen2_irq_init
+00009ba0 g     F .text	000000a8 __sfvwrite_small_str
+00008000 g     F .entry	0000000c __reset
+00008020 g       *ABS*	00000000 __flash_exceptions_start
+0000a300 g     O .bss	00000004 errno
+0000a308 g     O .bss	00000004 alt_argv
+000121d8 g       *ABS*	00000000 _gp
+00008e74 g     F .text	00000014 puts
+00008d6c g     F .text	0000003c _printf_r
+00008000 g       *ABS*	00000000 __alt_mem_onchip_memory2_0
+00008c88 g     F .text	00000064 .hidden __udivsi3
+0000a1e4 g     O .rwdata	00000004 _global_impure_ptr
+0000a3e0 g       *ABS*	00000000 __bss_end
+00008a08 g     F .text	00000008 lcd_clear
+00008b34 g     F .text	0000005c lcd_show_game_over
+00009ec4 g     F .text	00000004 alt_dcache_flush_all
+0000a1f4 g       *ABS*	00000000 __ram_rwdata_end
+00009e0c g     F .text	00000060 write
+0000a0f8 g       *ABS*	00000000 __ram_rodata_end
+0000a1ec g     O .rwdata	00000004 jtag_uart_0
+00008cec g     F .text	00000058 .hidden __umodsi3
+0000a3e0 g       *ABS*	00000000 end
+0000ddc0 g       *ABS*	00000000 __alt_stack_pointer
+00009e90 g     F .text	00000034 altera_avalon_jtag_uart_write
+000095a0 g     F .text	0000052c ___vfprintf_internal_r
+00008e88 g     F .text	00000064 _sprintf_r
+00008020 g     F .text	0000003c _start
+00009e8c g     F .text	00000004 alt_sys_init
+00008a40 g     F .text	0000009c lcd_print
+00008d44 g     F .text	00000028 .hidden __mulsi3
+0000a0f8 g       *ABS*	00000000 __ram_rwdata_start
+00009ed4 g       *ABS*	00000000 __ram_rodata_start
+0000a3e0 g       *ABS*	00000000 __alt_stack_base
+00008fec g     F .text	0000052c ___svfprintf_internal_r
+00009ae8 g     F .text	000000b8 __sfvwrite_small_dev
+0000a2f0 g       *ABS*	00000000 __bss_start
+00008990 g     F .text	00000078 lcd_init
+000083a4 g     F .text	000004dc main
+0000a304 g     O .bss	00000004 alt_envp
+0000a1f0 g     O .rwdata	00000004 alt_errno
+00008adc g     F .text	00000058 lcd_show_score
+00008b90 g     F .text	00000084 .hidden __divsi3
+00009ed4 g       *ABS*	00000000 __flash_rodata_start
+00009e6c g     F .text	00000020 alt_irq_init
+00008eec g     F .text	00000078 sprintf
+00008a10 g     F .text	00000030 lcd_set_cursor
+00009ca8 g     F .text	00000058 _write_r
+0000a1e8 g     O .rwdata	00000004 _impure_ptr
+0000a30c g     O .bss	00000004 alt_argc
+00009518 g     F .text	0000001c __vfprintf_internal_unused
+00008020 g       *ABS*	00000000 __ram_exceptions_start
+0000a1f4 g       *ABS*	00000000 _edata
+0000a3e0 g       *ABS*	00000000 _end
+00008020 g       *ABS*	00000000 __ram_exceptions_end
+00008c14 g     F .text	00000074 .hidden __modsi3
+0000ddc0 g       *ABS*	00000000 __alt_data_end
+0000800c g       .entry	00000000 _exit
+00008f64 g     F .text	0000001c strlen
+00009ec8 g     F .text	00000004 alt_icache_flush_all
+00009acc g     F .text	0000001c __vfprintf_internal
+00009d00 g     F .text	000000e0 alt_load
+
+
+
+Disassembly of section .entry:
+
+00008000 <__reset>:
+ * Jump to the _start entry point in the .text section if reset code
+ * is allowed or if optimizing for RTL simulation.
+ */
+#if defined(ALT_ALLOW_CODE_AT_RESET) || defined(ALT_SIM_OPTIMIZE)
+    /* Jump to the _start entry point in the .text section. */
+    movhi r1, %hi(_start)
+    8000:	00400034 	movhi	at,0
+    ori r1, r1, %lo(_start)
+    8004:	08600814 	ori	at,at,32800
+    jmp r1
+    8008:	0800683a 	jmp	at
+
+0000800c <_exit>:
+	...
+
+Disassembly of section .text:
+
+00008020 <_start>:
+
+    /*
+     * Now that the caches are initialized, set up the stack pointer and global pointer.
+     * The values provided by the linker are assumed to be correctly aligned.
+     */
+    movhi sp, %hi(__alt_stack_pointer)
+    8020:	06c00034 	movhi	sp,0
+    ori sp, sp, %lo(__alt_stack_pointer)
+    8024:	def77014 	ori	sp,sp,56768
+    movhi gp, %hi(_gp)
+    8028:	06800074 	movhi	gp,1
+    ori gp, gp, %lo(_gp)
+    802c:	d6887614 	ori	gp,gp,8664
+ */
+#ifndef ALT_SIM_OPTIMIZE
+    /* Log that the BSS is about to be cleared. */
+    ALT_LOG_PUTS(alt_log_msg_bss)
+
+    movhi r2, %hi(__bss_start)
+    8030:	00800034 	movhi	r2,0
+    ori r2, r2, %lo(__bss_start)
+    8034:	10a8bc14 	ori	r2,r2,41712
+
+    movhi r3, %hi(__bss_end)
+    8038:	00c00034 	movhi	r3,0
+    ori r3, r3, %lo(__bss_end)
+    803c:	18e8f814 	ori	r3,r3,41952
+
+    beq r2, r3, 1f
+    8040:	10c00326 	beq	r2,r3,8050 <_start+0x30>
+
+0:
+    stw zero, (r2)
+    8044:	10000015 	stw	zero,0(r2)
+    addi r2, r2, 4
+    8048:	10800104 	addi	r2,r2,4
+    bltu r2, r3, 0b
+    804c:	10fffd36 	bltu	r2,r3,8044 <_gp+0xffff5e6c>
+     * section aren't defined until alt_load() has been called).
+     */
+    mov   et, zero
+#endif
+
+    call alt_load
+    8050:	0009d000 	call	9d00 <alt_load>
+
+    /* Log that alt_main is about to be called. */
+    ALT_LOG_PUTS(alt_log_msg_alt_main)
+
+    /* Call the C entry point. It should never return. */
+    call alt_main
+    8054:	0009de00 	call	9de0 <alt_main>
+
+00008058 <alt_after_alt_main>:
+
+    /* Wait in infinite loop in case alt_main does return. */
+alt_after_alt_main:
+    br alt_after_alt_main
+    8058:	003fff06 	br	8058 <_gp+0xffff5e80>
+
+0000805c <short_delay>:
+
+/* ===========================
+   Simple Delay Function
+   =========================== */
+
+static void short_delay(uint32_t count) {
+    805c:	deffff04 	addi	sp,sp,-4
+    volatile uint32_t i;
+    for (i = 0; i < count; i++);
+    8060:	d8000015 	stw	zero,0(sp)
+    8064:	d8800017 	ldw	r2,0(sp)
+    8068:	1100042e 	bgeu	r2,r4,807c <short_delay+0x20>
+    806c:	d8800017 	ldw	r2,0(sp)
+    8070:	10800044 	addi	r2,r2,1
+    8074:	d8800015 	stw	r2,0(sp)
+    8078:	003ffa06 	br	8064 <_gp+0xffff5e8c>
+}
+    807c:	dec00104 	addi	sp,sp,4
+    8080:	f800283a 	ret
+
+00008084 <check_collision>:
+
+/* ===========================
+   Game Logic
+   =========================== */
+
+static uint8_t check_collision(Point p) {
+    8084:	defffe04 	addi	sp,sp,-8
+    8088:	d900000d 	sth	r4,0(sp)
+    /* Check self-collision - INCLUDING tail for debugging */
+    for (uint16_t i = 1; i < snake_len; i++) {  // Changed to snake_len (not -1)
+    808c:	d1a0018b 	ldhu	r6,-32762(gp)
+        if (snake[i].x == p.x && snake[i].y == p.y) {
+    8090:	d9c00043 	ldbu	r7,1(sp)
+    8094:	00800074 	movhi	r2,1
+
+/* ===========================
+   Game Logic
+   =========================== */
+
+static uint8_t check_collision(Point p) {
+    8098:	dfc00115 	stw	ra,4(sp)
+    809c:	10a8c8c4 	addi	r2,r2,-23773
+    /* Check self-collision - INCLUDING tail for debugging */
+    for (uint16_t i = 1; i < snake_len; i++) {  // Changed to snake_len (not -1)
+    80a0:	01400044 	movi	r5,1
+        if (snake[i].x == p.x && snake[i].y == p.y) {
+    80a4:	21003fcc 	andi	r4,r4,255
+   Game Logic
+   =========================== */
+
+static uint8_t check_collision(Point p) {
+    /* Check self-collision - INCLUDING tail for debugging */
+    for (uint16_t i = 1; i < snake_len; i++) {  // Changed to snake_len (not -1)
+    80a8:	28ffffcc 	andi	r3,r5,65535
+    80ac:	19800c2e 	bgeu	r3,r6,80e0 <check_collision+0x5c>
+        if (snake[i].x == p.x && snake[i].y == p.y) {
+    80b0:	10ffffc3 	ldbu	r3,-1(r2)
+    80b4:	1900071e 	bne	r3,r4,80d4 <check_collision+0x50>
+    80b8:	10c00003 	ldbu	r3,0(r2)
+    80bc:	19c0051e 	bne	r3,r7,80d4 <check_collision+0x50>
+            printf("COLLISION with segment %d at length %d\n", i, snake_len);
+    80c0:	01000074 	movhi	r4,1
+    80c4:	2127b504 	addi	r4,r4,-24876
+    80c8:	0008da80 	call	8da8 <printf>
+            return 1;
+    80cc:	00800044 	movi	r2,1
+    80d0:	00000406 	br	80e4 <check_collision+0x60>
+    80d4:	29400044 	addi	r5,r5,1
+    80d8:	10800084 	addi	r2,r2,2
+    80dc:	003ff206 	br	80a8 <_gp+0xffff5ed0>
+        }
+    }
+    return 0;
+    80e0:	0005883a 	mov	r2,zero
+}
+    80e4:	dfc00117 	ldw	ra,4(sp)
+    80e8:	dec00204 	addi	sp,sp,8
+    80ec:	f800283a 	ret
+
+000080f0 <spawn_food>:
+
+static void spawn_food(void) {
+    80f0:	defffc04 	addi	sp,sp,-16
+    80f4:	dc400115 	stw	r17,4(sp)
+    static uint32_t seed = 12345;
+    uint8_t attempts = 0;
+
+    do {
+        /* Simple pseudo-random */
+        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF;
+    80f8:	04600034 	movhi	r17,32768
+        }
+    }
+    return 0;
+}
+
+static void spawn_food(void) {
+    80fc:	dc800215 	stw	r18,8(sp)
+    8100:	dfc00315 	stw	ra,12(sp)
+    8104:	dc000015 	stw	r16,0(sp)
+    8108:	04800c84 	movi	r18,50
+    static uint32_t seed = 12345;
+    uint8_t attempts = 0;
+
+    do {
+        /* Simple pseudo-random */
+        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF;
+    810c:	8c7fffc4 	addi	r17,r17,-1
+    8110:	d1200017 	ldw	r4,-32768(gp)
+    8114:	015071b4 	movhi	r5,16838
+    8118:	29539b44 	addi	r5,r5,20077
+    811c:	0008d440 	call	8d44 <__mulsi3>
+    8120:	108c0e44 	addi	r2,r2,12345
+    8124:	1460703a 	and	r16,r2,r17
+        food.x = (seed >> 16) % MATRIX_W;
+    8128:	8008d43a 	srli	r4,r16,16
+    static uint32_t seed = 12345;
+    uint8_t attempts = 0;
+
+    do {
+        /* Simple pseudo-random */
+        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF;
+    812c:	d4200015 	stw	r16,-32768(gp)
+        food.x = (seed >> 16) % MATRIX_W;
+        food.y = (seed >> 8) % MATRIX_H;
+    8130:	8020d23a 	srli	r16,r16,8
+    uint8_t attempts = 0;
+
+    do {
+        /* Simple pseudo-random */
+        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF;
+        food.x = (seed >> 16) % MATRIX_W;
+    8134:	01400304 	movi	r5,12
+    8138:	0008cec0 	call	8cec <__umodsi3>
+        food.y = (seed >> 8) % MATRIX_H;
+    813c:	840001cc 	andi	r16,r16,7
+    8140:	d4204905 	stb	r16,-32476(gp)
+        attempts++;
+    } while (check_collision(food) && attempts < 50);
+    8144:	8020923a 	slli	r16,r16,8
+    8148:	11003fcc 	andi	r4,r2,255
+    uint8_t attempts = 0;
+
+    do {
+        /* Simple pseudo-random */
+        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF;
+        food.x = (seed >> 16) % MATRIX_W;
+    814c:	d0a048c5 	stb	r2,-32477(gp)
+        food.y = (seed >> 8) % MATRIX_H;
+        attempts++;
+    } while (check_collision(food) && attempts < 50);
+    8150:	8108b03a 	or	r4,r16,r4
+    8154:	00080840 	call	8084 <check_collision>
+    8158:	10803fcc 	andi	r2,r2,255
+    815c:	10000426 	beq	r2,zero,8170 <spawn_food+0x80>
+    8160:	90bfffc4 	addi	r2,r18,-1
+    8164:	1025883a 	mov	r18,r2
+    8168:	10803fcc 	andi	r2,r2,255
+    816c:	103fe81e 	bne	r2,zero,8110 <_gp+0xffff5f38>
+
+    printf("Food at (%d,%d)\n", food.x, food.y);
+    8170:	d1a04903 	ldbu	r6,-32476(gp)
+    8174:	d16048c3 	ldbu	r5,-32477(gp)
+    8178:	01000074 	movhi	r4,1
+    817c:	2127bf04 	addi	r4,r4,-24836
+}
+    8180:	dfc00317 	ldw	ra,12(sp)
+    8184:	dc800217 	ldw	r18,8(sp)
+    8188:	dc400117 	ldw	r17,4(sp)
+    818c:	dc000017 	ldw	r16,0(sp)
+    8190:	dec00404 	addi	sp,sp,16
+        food.x = (seed >> 16) % MATRIX_W;
+        food.y = (seed >> 8) % MATRIX_H;
+        attempts++;
+    } while (check_collision(food) && attempts < 50);
+
+    printf("Food at (%d,%d)\n", food.x, food.y);
+    8194:	0008da81 	jmpi	8da8 <printf>
+
+00008198 <init_game>:
+}
+
+static uint8_t game_over = 0;
+
+static void init_game(void) {
+    printf("\n=== SNAKE GAME (MEDIUM SPEED) ===\n");
+    8198:	01000074 	movhi	r4,1
+    printf("Food at (%d,%d)\n", food.x, food.y);
+}
+
+static uint8_t game_over = 0;
+
+static void init_game(void) {
+    819c:	defffb04 	addi	sp,sp,-20
+    printf("\n=== SNAKE GAME (MEDIUM SPEED) ===\n");
+    81a0:	2127c404 	addi	r4,r4,-24816
+    printf("Food at (%d,%d)\n", food.x, food.y);
+}
+
+static uint8_t game_over = 0;
+
+static void init_game(void) {
+    81a4:	dfc00415 	stw	ra,16(sp)
+    81a8:	dc000315 	stw	r16,12(sp)
+    printf("\n=== SNAKE GAME (MEDIUM SPEED) ===\n");
+    81ac:	0008e740 	call	8e74 <puts>
+
+    snake_len = 3;
+    81b0:	008000c4 	movi	r2,3
+    game_over = 0;
+
+    uint8_t y = 4;      // Center row
+    uint8_t head_x = 6; // Center column
+
+    snake[0] = (Point){head_x, y};      // Head
+    81b4:	04000074 	movhi	r16,1
+    81b8:	8428c804 	addi	r16,r16,-23776
+static uint8_t game_over = 0;
+
+static void init_game(void) {
+    printf("\n=== SNAKE GAME (MEDIUM SPEED) ===\n");
+
+    snake_len = 3;
+    81bc:	d0a0018d 	sth	r2,-32762(gp)
+    game_over = 0;
+
+    uint8_t y = 4;      // Center row
+    uint8_t head_x = 6; // Center column
+
+    snake[0] = (Point){head_x, y};      // Head
+    81c0:	00800184 	movi	r2,6
+    snake[1] = (Point){head_x - 1, y};  // Body
+    81c4:	00c00144 	movi	r3,5
+    game_over = 0;
+
+    uint8_t y = 4;      // Center row
+    uint8_t head_x = 6; // Center column
+
+    snake[0] = (Point){head_x, y};      // Head
+    81c8:	80800005 	stb	r2,0(r16)
+    81cc:	00800104 	movi	r2,4
+    81d0:	80800045 	stb	r2,1(r16)
+    snake[1] = (Point){head_x - 1, y};  // Body
+    81d4:	80c00085 	stb	r3,2(r16)
+    81d8:	808000c5 	stb	r2,3(r16)
+    snake[2] = (Point){head_x - 2, y};  // Tail
+    81dc:	80800105 	stb	r2,4(r16)
+    81e0:	80800145 	stb	r2,5(r16)
+
+static void init_game(void) {
+    printf("\n=== SNAKE GAME (MEDIUM SPEED) ===\n");
+
+    snake_len = 3;
+    dir = 0;        // Start moving DOWN
+    81e4:	d0204885 	stb	zero,-32478(gp)
+    next_dir = 0;   // Next direction is also DOWN
+    81e8:	d0204845 	stb	zero,-32479(gp)
+    move_counter = 0;
+    81ec:	d0204715 	stw	zero,-32484(gp)
+    game_over = 0;
+    81f0:	d0204605 	stb	zero,-32488(gp)
+
+    snake[0] = (Point){head_x, y};      // Head
+    snake[1] = (Point){head_x - 1, y};  // Body
+    snake[2] = (Point){head_x - 2, y};  // Tail
+
+    spawn_food();
+    81f4:	00080f00 	call	80f0 <spawn_food>
+
+    printf("Snake: H(%d,%d) B(%d,%d) T(%d,%d)\n",
+    81f8:	80800143 	ldbu	r2,5(r16)
+    81fc:	81c00083 	ldbu	r7,2(r16)
+    8200:	81800043 	ldbu	r6,1(r16)
+    8204:	d8800215 	stw	r2,8(sp)
+    8208:	80800103 	ldbu	r2,4(r16)
+    820c:	81400003 	ldbu	r5,0(r16)
+    8210:	01000074 	movhi	r4,1
+    8214:	d8800115 	stw	r2,4(sp)
+    8218:	808000c3 	ldbu	r2,3(r16)
+    821c:	2127cd04 	addi	r4,r4,-24780
+    8220:	d8800015 	stw	r2,0(sp)
+    8224:	0008da80 	call	8da8 <printf>
+           snake[0].x, snake[0].y, snake[1].x, snake[1].y, snake[2].x, snake[2].y);
+
+}
+    8228:	dfc00417 	ldw	ra,16(sp)
+    822c:	dc000317 	ldw	r16,12(sp)
+    8230:	dec00504 	addi	sp,sp,20
+    8234:	f800283a 	ret
+
+00008238 <multiplex_display>:
+
+}
+
+static void multiplex_display(void) {
+    /* 1. Turn off current row AND columns */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 0);
+    8238:	00800074 	movhi	r2,1
+    }
+
+
+}
+
+static void multiplex_display(void) {
+    823c:	defffe04 	addi	sp,sp,-8
+    /* 1. Turn off current row AND columns */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 0);
+    8240:	10841404 	addi	r2,r2,4176
+    8244:	10000035 	stwio	zero,0(r2)
+    IOWR_ALTERA_AVALON_PIO_DATA(COL_12_BASE, 0);
+    8248:	01000074 	movhi	r4,1
+    824c:	21041804 	addi	r4,r4,4192
+    8250:	20000035 	stwio	zero,0(r4)
+
+    /* 2. CRITICAL: Blanking period - wait for everything to settle */
+    /* This gives time for transistors/LEDs to fully turn off */
+    for (volatile int i = 0; i < 5; i++);  // Very short delay
+    8254:	d8000115 	stw	zero,4(sp)
+    8258:	1007883a 	mov	r3,r2
+    825c:	01400104 	movi	r5,4
+    8260:	d8800117 	ldw	r2,4(sp)
+    8264:	28800416 	blt	r5,r2,8278 <multiplex_display+0x40>
+    8268:	d8800117 	ldw	r2,4(sp)
+    826c:	10800044 	addi	r2,r2,1
+    8270:	d8800115 	stw	r2,4(sp)
+    8274:	003ffa06 	br	8260 <_gp+0xffff6088>
+
+    /* 3. Set columns for next row */
+    uint16_t cols = frame_buffer[current_row];
+    8278:	d0a04803 	ldbu	r2,-32480(gp)
+    827c:	01400074 	movhi	r5,1
+    8280:	2968c404 	addi	r5,r5,-23792
+    8284:	1085883a 	add	r2,r2,r2
+    8288:	2885883a 	add	r2,r5,r2
+    IOWR_ALTERA_AVALON_PIO_DATA(COL_12_BASE, cols);
+    828c:	1080000b 	ldhu	r2,0(r2)
+    8290:	20800035 	stwio	r2,0(r4)
+
+    /* 4. Another tiny delay before enabling row */
+    for (volatile int i = 0; i < 2; i++);  // Even shorter delay
+    8294:	d8000015 	stw	zero,0(sp)
+    8298:	01000044 	movi	r4,1
+    829c:	d8800017 	ldw	r2,0(sp)
+    82a0:	20800416 	blt	r4,r2,82b4 <multiplex_display+0x7c>
+    82a4:	d8800017 	ldw	r2,0(sp)
+    82a8:	10800044 	addi	r2,r2,1
+    82ac:	d8800015 	stw	r2,0(sp)
+    82b0:	003ffa06 	br	829c <_gp+0xffff60c4>
+
+    /* 5. Enable this row */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 1u << current_row);
+    82b4:	d1204803 	ldbu	r4,-32480(gp)
+    82b8:	00800044 	movi	r2,1
+    82bc:	1104983a 	sll	r2,r2,r4
+    82c0:	18800035 	stwio	r2,0(r3)
+
+    /* Move to next row */
+    current_row++;
+    82c4:	d0a04803 	ldbu	r2,-32480(gp)
+    if (current_row >= MATRIX_H) {
+    82c8:	010001c4 	movi	r4,7
+
+    /* 5. Enable this row */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 1u << current_row);
+
+    /* Move to next row */
+    current_row++;
+    82cc:	10800044 	addi	r2,r2,1
+    if (current_row >= MATRIX_H) {
+    82d0:	10c03fcc 	andi	r3,r2,255
+    82d4:	20c00236 	bltu	r4,r3,82e0 <multiplex_display+0xa8>
+
+    /* 5. Enable this row */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 1u << current_row);
+
+    /* Move to next row */
+    current_row++;
+    82d8:	d0a04805 	stb	r2,-32480(gp)
+    82dc:	00000106 	br	82e4 <multiplex_display+0xac>
+    if (current_row >= MATRIX_H) {
+        current_row = 0;
+    82e0:	d0204805 	stb	zero,-32480(gp)
+    }
+}
+    82e4:	dec00204 	addi	sp,sp,8
+    82e8:	f800283a 	ret
+
+000082ec <draw_game>:
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+        frame_buffer[i] = 0;
+    82ec:	01400074 	movhi	r5,1
+    }
+}
+
+static void draw_game(void) {
+    82f0:	0005883a 	mov	r2,zero
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+        frame_buffer[i] = 0;
+    82f4:	2968c404 	addi	r5,r5,-23792
+        }
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+    82f8:	00c00404 	movi	r3,16
+        frame_buffer[i] = 0;
+    82fc:	1149883a 	add	r4,r2,r5
+    8300:	01c00074 	movhi	r7,1
+    8304:	2000000d 	sth	zero,0(r4)
+    8308:	10800084 	addi	r2,r2,2
+    830c:	39e8c404 	addi	r7,r7,-23792
+        }
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+    8310:	10fffa1e 	bne	r2,r3,82fc <_gp+0xffff6124>
+/* ===========================
+   Display Functions
+   =========================== */
+
+static void set_pixel(uint8_t x, uint8_t y, uint8_t on) {
+    if (x < MATRIX_W && y < MATRIX_H) {
+    8314:	d12048c3 	ldbu	r4,-32477(gp)
+    8318:	008002c4 	movi	r2,11
+    831c:	11000a36 	bltu	r2,r4,8348 <draw_game+0x5c>
+    8320:	d0a04903 	ldbu	r2,-32476(gp)
+    8324:	00c001c4 	movi	r3,7
+    8328:	18800736 	bltu	r3,r2,8348 <draw_game+0x5c>
+        if (on) {
+            frame_buffer[y] |= (1u << x);
+    832c:	1085883a 	add	r2,r2,r2
+    8330:	3885883a 	add	r2,r7,r2
+    8334:	00c00044 	movi	r3,1
+    8338:	1908983a 	sll	r4,r3,r4
+    833c:	10c0000b 	ldhu	r3,0(r2)
+    8340:	20c6b03a 	or	r3,r4,r3
+    8344:	10c0000d 	sth	r3,0(r2)
+
+    /* Draw food */
+        set_pixel(food.x, food.y, 1);
+
+    /* Draw snake */
+    for (uint16_t i = 0; i < snake_len; i++) {
+    8348:	d220018b 	ldhu	r8,-32762(gp)
+    834c:	00c00074 	movhi	r3,1
+    8350:	18e8c844 	addi	r3,r3,-23775
+    8354:	000b883a 	mov	r5,zero
+/* ===========================
+   Display Functions
+   =========================== */
+
+static void set_pixel(uint8_t x, uint8_t y, uint8_t on) {
+    if (x < MATRIX_W && y < MATRIX_H) {
+    8358:	024002c4 	movi	r9,11
+    835c:	028001c4 	movi	r10,7
+        if (on) {
+            frame_buffer[y] |= (1u << x);
+    8360:	02c00044 	movi	r11,1
+
+    /* Draw food */
+        set_pixel(food.x, food.y, 1);
+
+    /* Draw snake */
+    for (uint16_t i = 0; i < snake_len; i++) {
+    8364:	28bfffcc 	andi	r2,r5,65535
+    8368:	12000d26 	beq	r2,r8,83a0 <draw_game+0xb4>
+/* ===========================
+   Display Functions
+   =========================== */
+
+static void set_pixel(uint8_t x, uint8_t y, uint8_t on) {
+    if (x < MATRIX_W && y < MATRIX_H) {
+    836c:	193fffc3 	ldbu	r4,-1(r3)
+    8370:	49000836 	bltu	r9,r4,8394 <draw_game+0xa8>
+    8374:	18800003 	ldbu	r2,0(r3)
+    8378:	50800636 	bltu	r10,r2,8394 <draw_game+0xa8>
+        if (on) {
+            frame_buffer[y] |= (1u << x);
+    837c:	1085883a 	add	r2,r2,r2
+    8380:	3885883a 	add	r2,r7,r2
+    8384:	1180000b 	ldhu	r6,0(r2)
+    8388:	5908983a 	sll	r4,r11,r4
+    838c:	2188b03a 	or	r4,r4,r6
+    8390:	1100000d 	sth	r4,0(r2)
+
+    /* Draw food */
+        set_pixel(food.x, food.y, 1);
+
+    /* Draw snake */
+    for (uint16_t i = 0; i < snake_len; i++) {
+    8394:	29400044 	addi	r5,r5,1
+    8398:	18c00084 	addi	r3,r3,2
+    839c:	003ff106 	br	8364 <_gp+0xffff618c>
+        set_pixel(snake[i].x, snake[i].y, 1);
+    }
+
+
+}
+    83a0:	f800283a 	ret
+
+000083a4 <main>:
+/* ===========================
+   Main Function - MEDIUM SPEED
+   =========================== */
+
+int main(void) {
+    printf("=== SNAKE GAME (PERFECT SPEED) ===\n");
+    83a4:	01000074 	movhi	r4,1
+
+/* ===========================
+   Main Function - MEDIUM SPEED
+   =========================== */
+
+int main(void) {
+    83a8:	defff404 	addi	sp,sp,-48
+    printf("=== SNAKE GAME (PERFECT SPEED) ===\n");
+    83ac:	2127d604 	addi	r4,r4,-24744
+
+/* ===========================
+   Main Function - MEDIUM SPEED
+   =========================== */
+
+int main(void) {
+    83b0:	dfc00b15 	stw	ra,44(sp)
+    83b4:	df000a15 	stw	fp,40(sp)
+    83b8:	ddc00915 	stw	r23,36(sp)
+    83bc:	dd800815 	stw	r22,32(sp)
+    83c0:	dd400715 	stw	r21,28(sp)
+    83c4:	dd000615 	stw	r20,24(sp)
+    83c8:	dcc00515 	stw	r19,20(sp)
+    83cc:	dc800415 	stw	r18,16(sp)
+    83d0:	dc400315 	stw	r17,12(sp)
+    83d4:	dc000215 	stw	r16,8(sp)
+    printf("=== SNAKE GAME (PERFECT SPEED) ===\n");
+    83d8:	0008e740 	call	8e74 <puts>
+    printf("Speed: Start=%d, Min=%d\n", INITIAL_SPEED, MIN_SPEED);
+    83dc:	01000074 	movhi	r4,1
+    83e0:	01801404 	movi	r6,80
+    83e4:	01403c04 	movi	r5,240
+    83e8:	2127df04 	addi	r4,r4,-24708
+    83ec:	0008da80 	call	8da8 <printf>
+    printf("===============================\n");
+    83f0:	01000074 	movhi	r4,1
+    83f4:	2127e604 	addi	r4,r4,-24680
+    83f8:	0008e740 	call	8e74 <puts>
+
+    /* Clear display */
+    IOWR_ALTERA_AVALON_PIO_DATA(ROW_8_BASE, 0);
+    83fc:	00800074 	movhi	r2,1
+    8400:	10841404 	addi	r2,r2,4176
+    8404:	10000035 	stwio	zero,0(r2)
+    IOWR_ALTERA_AVALON_PIO_DATA(COL_12_BASE, 0);
+    8408:	00800074 	movhi	r2,1
+    840c:	10841804 	addi	r2,r2,4192
+    8410:	10000035 	stwio	zero,0(r2)
+
+    /* Initialize LCD */
+    lcd_init();
+    8414:	00089900 	call	8990 <lcd_init>
+    lcd_clear();
+    8418:	0008a080 	call	8a08 <lcd_clear>
+
+    lcd_set_cursor(0,0);
+    841c:	000b883a 	mov	r5,zero
+    8420:	0009883a 	mov	r4,zero
+    8424:	0008a100 	call	8a10 <lcd_set_cursor>
+    lcd_print("Snake Game");
+    8428:	01000074 	movhi	r4,1
+    842c:	2127ee04 	addi	r4,r4,-24648
+    8430:	0008a400 	call	8a40 <lcd_print>
+
+    lcd_show_score(0);
+    8434:	0009883a 	mov	r4,zero
+    8438:	0008adc0 	call	8adc <lcd_show_score>
+
+    /* Initialize game */
+    init_game();
+    843c:	00081980 	call	8198 <init_game>
+
+    printf("\nCONTROLS:\n");
+    8440:	01000074 	movhi	r4,1
+    8444:	2127f104 	addi	r4,r4,-24636
+    8448:	0008e740 	call	8e74 <puts>
+    printf("Button 3 (0x07): UP\n");
+    844c:	01000074 	movhi	r4,1
+    8450:	2127f404 	addi	r4,r4,-24624
+    8454:	0008e740 	call	8e74 <puts>
+    printf("Button 0 (0x0E): DOWN\n");
+    8458:	01000074 	movhi	r4,1
+    845c:	2127f904 	addi	r4,r4,-24604
+    8460:	0008e740 	call	8e74 <puts>
+    printf("Button 2 (0x0B): LEFT\n");
+    8464:	01000074 	movhi	r4,1
+    8468:	2127ff04 	addi	r4,r4,-24580
+    846c:	0008e740 	call	8e74 <puts>
+    printf("Button 1 (0x0D): RIGHT\n");
+    8470:	01000074 	movhi	r4,1
+    8474:	21280504 	addi	r4,r4,-24556
+    8478:	0008e740 	call	8e74 <puts>
+    printf("Reset Button: Press to restart\n");
+    847c:	01000074 	movhi	r4,1
+    8480:	21280b04 	addi	r4,r4,-24532
+    8484:	0008e740 	call	8e74 <puts>
+    printf("\nGame starting...\n");
+    8488:	01000074 	movhi	r4,1
+
+}
+
+/* Move snake and return 1 if game over */
+static uint8_t move_snake(void) {
+    Point head = snake[0];
+    848c:	05000074 	movhi	r20,1
+    printf("Button 3 (0x07): UP\n");
+    printf("Button 0 (0x0E): DOWN\n");
+    printf("Button 2 (0x0B): LEFT\n");
+    printf("Button 1 (0x0D): RIGHT\n");
+    printf("Reset Button: Press to restart\n");
+    printf("\nGame starting...\n");
+    8490:	21281304 	addi	r4,r4,-24500
+   Button Handling
+   =========================== */
+
+static void handle_buttons(void) {
+    static uint8_t last_button_state = BUTTON_NONE;
+    uint8_t current_state = IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE) & 0x0F;
+    8494:	05400074 	movhi	r21,1
+
+}
+
+/* Move snake and return 1 if game over */
+static uint8_t move_snake(void) {
+    Point head = snake[0];
+    8498:	a528c804 	addi	r20,r20,-23776
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+        frame_buffer[i] = 0;
+    849c:	05800074 	movhi	r22,1
+    printf("Button 3 (0x07): UP\n");
+    printf("Button 0 (0x0E): DOWN\n");
+    printf("Button 2 (0x0B): LEFT\n");
+    printf("Button 1 (0x0D): RIGHT\n");
+    printf("Reset Button: Press to restart\n");
+    printf("\nGame starting...\n");
+    84a0:	0008e740 	call	8e74 <puts>
+
+    /* Game variables */
+    uint32_t current_speed = INITIAL_SPEED;
+    uint32_t reset_counter = 0;
+    uint32_t speed_counter = 0;
+    84a4:	0027883a 	mov	r19,zero
+    printf("Reset Button: Press to restart\n");
+    printf("\nGame starting...\n");
+
+    /* Game variables */
+    uint32_t current_speed = INITIAL_SPEED;
+    uint32_t reset_counter = 0;
+    84a8:	0025883a 	mov	r18,zero
+    printf("Button 1 (0x0D): RIGHT\n");
+    printf("Reset Button: Press to restart\n");
+    printf("\nGame starting...\n");
+
+    /* Game variables */
+    uint32_t current_speed = INITIAL_SPEED;
+    84ac:	04403c04 	movi	r17,240
+   Button Handling
+   =========================== */
+
+static void handle_buttons(void) {
+    static uint8_t last_button_state = BUTTON_NONE;
+    uint8_t current_state = IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE) & 0x0F;
+    84b0:	ad441c04 	addi	r21,r21,4208
+    84b4:	a021883a 	mov	r16,r20
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+        frame_buffer[i] = 0;
+    84b8:	b5a8c404 	addi	r22,r22,-23792
+   Button Handling
+   =========================== */
+
+static void handle_buttons(void) {
+    static uint8_t last_button_state = BUTTON_NONE;
+    uint8_t current_state = IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE) & 0x0F;
+    84bc:	adc00037 	ldwio	r23,0(r21)
+
+    if (game_over) {
+    84c0:	d0a04603 	ldbu	r2,-32488(gp)
+    84c4:	10002d1e 	bne	r2,zero,857c <main+0x1d8>
+           return;
+       }
+
+    /* Only process when button state changes AND a button is pressed */
+    if (current_state == last_button_state || current_state == BUTTON_NONE) {
+    84c8:	d0e00103 	ldbu	r3,-32764(gp)
+   Button Handling
+   =========================== */
+
+static void handle_buttons(void) {
+    static uint8_t last_button_state = BUTTON_NONE;
+    uint8_t current_state = IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE) & 0x0F;
+    84cc:	bdc003cc 	andi	r23,r23,15
+    if (game_over) {
+           return;
+       }
+
+    /* Only process when button state changes AND a button is pressed */
+    if (current_state == last_button_state || current_state == BUTTON_NONE) {
+    84d0:	b8803fcc 	andi	r2,r23,255
+    84d4:	10c02826 	beq	r2,r3,8578 <main+0x1d4>
+    84d8:	00c003c4 	movi	r3,15
+    84dc:	10c02626 	beq	r2,r3,8578 <main+0x1d4>
+        last_button_state = current_state;  // <-- KEY FIX!
+        return;
+    }
+
+    /* Map button to direction */
+    if (current_state == BUTTON_RIGHT) {
+    84e0:	00c00344 	movi	r3,13
+    84e4:	10c0081e 	bne	r2,r3,8508 <main+0x164>
+        /* Prevent 180-degree turn (UP <-> DOWN) */
+        if (dir != 1) {
+    84e8:	d0e04883 	ldbu	r3,-32478(gp)
+    84ec:	00800044 	movi	r2,1
+    84f0:	18802126 	beq	r3,r2,8578 <main+0x1d4>
+            next_dir = 3;
+    84f4:	008000c4 	movi	r2,3
+            printf("RIGHT\n");
+    84f8:	01000074 	movhi	r4,1
+
+    /* Map button to direction */
+    if (current_state == BUTTON_RIGHT) {
+        /* Prevent 180-degree turn (UP <-> DOWN) */
+        if (dir != 1) {
+            next_dir = 3;
+    84fc:	d0a04845 	stb	r2,-32479(gp)
+            printf("RIGHT\n");
+    8500:	21281804 	addi	r4,r4,-24480
+    8504:	00001b06 	br	8574 <main+0x1d0>
+        }
+    }
+    else if (current_state == BUTTON_LEFT) {
+    8508:	00c002c4 	movi	r3,11
+    850c:	10c0081e 	bne	r2,r3,8530 <main+0x18c>
+        /* Prevent 180-degree turn (DOWN <-> UP) */
+        if (dir != 3) {
+    8510:	d0e04883 	ldbu	r3,-32478(gp)
+    8514:	008000c4 	movi	r2,3
+    8518:	18801726 	beq	r3,r2,8578 <main+0x1d4>
+            next_dir = 1;
+    851c:	00800044 	movi	r2,1
+            printf("LEFT\n");
+    8520:	01000074 	movhi	r4,1
+        }
+    }
+    else if (current_state == BUTTON_LEFT) {
+        /* Prevent 180-degree turn (DOWN <-> UP) */
+        if (dir != 3) {
+            next_dir = 1;
+    8524:	d0a04845 	stb	r2,-32479(gp)
+            printf("LEFT\n");
+    8528:	21281a04 	addi	r4,r4,-24472
+    852c:	00001106 	br	8574 <main+0x1d0>
+        }
+    }
+    else if (current_state == BUTTON_UP) {
+    8530:	00c001c4 	movi	r3,7
+    8534:	10c0071e 	bne	r2,r3,8554 <main+0x1b0>
+        /* Prevent 180-degree turn (LEFT <-> RIGHT) */
+        if (dir != 0) {
+    8538:	d0a04883 	ldbu	r2,-32478(gp)
+    853c:	10000e26 	beq	r2,zero,8578 <main+0x1d4>
+            next_dir = 2;
+    8540:	00800084 	movi	r2,2
+            printf("UP\n");
+    8544:	01000074 	movhi	r4,1
+        }
+    }
+    else if (current_state == BUTTON_UP) {
+        /* Prevent 180-degree turn (LEFT <-> RIGHT) */
+        if (dir != 0) {
+            next_dir = 2;
+    8548:	d0a04845 	stb	r2,-32479(gp)
+            printf("UP\n");
+    854c:	21281c04 	addi	r4,r4,-24464
+    8550:	00000806 	br	8574 <main+0x1d0>
+        }
+    }
+    else if (current_state == BUTTON_DOWN) {
+    8554:	00c00384 	movi	r3,14
+    8558:	10c0071e 	bne	r2,r3,8578 <main+0x1d4>
+        /* Prevent 180-degree turn (RIGHT <-> LEFT) */
+        if (dir != 2) {
+    855c:	d0e04883 	ldbu	r3,-32478(gp)
+    8560:	00800084 	movi	r2,2
+    8564:	18800426 	beq	r3,r2,8578 <main+0x1d4>
+            next_dir = 0;
+            printf("DOWN\n");
+    8568:	01000074 	movhi	r4,1
+        }
+    }
+    else if (current_state == BUTTON_DOWN) {
+        /* Prevent 180-degree turn (RIGHT <-> LEFT) */
+        if (dir != 2) {
+            next_dir = 0;
+    856c:	d0204845 	stb	zero,-32479(gp)
+            printf("DOWN\n");
+    8570:	21281d04 	addi	r4,r4,-24460
+    8574:	0008e740 	call	8e74 <puts>
+        }
+    }
+
+    last_button_state = current_state;
+    8578:	d5e00105 	stb	r23,-32764(gp)
+    while (1) {
+        /* 1. Handle direction buttons */
+        handle_buttons();
+
+        /* 2. Move snake at current speed - ONLY IF GAME IS NOT OVER */
+        if (!game_over) {
+    857c:	d0a04603 	ldbu	r2,-32488(gp)
+    8580:	10008e1e 	bne	r2,zero,87bc <main+0x418>
+            move_counter++;
+    8584:	d0a04717 	ldw	r2,-32484(gp)
+    8588:	10800044 	addi	r2,r2,1
+    858c:	d0a04715 	stw	r2,-32484(gp)
+            if (move_counter >= current_speed) {
+    8590:	14408a36 	bltu	r2,r17,87bc <main+0x418>
+static uint8_t move_snake(void) {
+    Point head = snake[0];
+    Point new_head = head;
+
+    /* Update direction */
+    dir = next_dir;
+    8594:	d0a04843 	ldbu	r2,-32479(gp)
+
+    /* Calculate new head position with wraparound */
+    switch (dir) {
+    8598:	00c00044 	movi	r3,1
+
+}
+
+/* Move snake and return 1 if game over */
+static uint8_t move_snake(void) {
+    Point head = snake[0];
+    859c:	a7000003 	ldbu	fp,0(r20)
+    Point new_head = head;
+
+    /* Update direction */
+    dir = next_dir;
+    85a0:	d0a04885 	stb	r2,-32478(gp)
+
+    /* Calculate new head position with wraparound */
+    switch (dir) {
+    85a4:	10803fcc 	andi	r2,r2,255
+
+}
+
+/* Move snake and return 1 if game over */
+static uint8_t move_snake(void) {
+    Point head = snake[0];
+    85a8:	a5c00043 	ldbu	r23,1(r20)
+
+    /* Update direction */
+    dir = next_dir;
+
+    /* Calculate new head position with wraparound */
+    switch (dir) {
+    85ac:	10c00c26 	beq	r2,r3,85e0 <main+0x23c>
+    85b0:	10000526 	beq	r2,zero,85c8 <main+0x224>
+    85b4:	00c00084 	movi	r3,2
+    85b8:	10c00c26 	beq	r2,r3,85ec <main+0x248>
+    85bc:	00c000c4 	movi	r3,3
+    85c0:	10c00e26 	beq	r2,r3,85fc <main+0x258>
+    85c4:	00001406 	br	8618 <main+0x274>
+        case 0:  // Down
+            new_head.x = (head.x + 1) % MATRIX_W;
+    85c8:	e1003fcc 	andi	r4,fp,255
+    85cc:	01400304 	movi	r5,12
+    85d0:	21000044 	addi	r4,r4,1
+    85d4:	0008c140 	call	8c14 <__modsi3>
+    85d8:	1039883a 	mov	fp,r2
+    85dc:	00000e06 	br	8618 <main+0x274>
+            break;
+        case 1:  // Left
+            new_head.y = (head.y + 1) % MATRIX_H;
+    85e0:	bdc00044 	addi	r23,r23,1
+    85e4:	bdc001cc 	andi	r23,r23,7
+    85e8:	00000b06 	br	8618 <main+0x274>
+            break;
+        case 2:  // Up
+            new_head.x = (head.x == 0) ? MATRIX_W - 1 : head.x - 1;
+    85ec:	e0803fcc 	andi	r2,fp,255
+    85f0:	10000626 	beq	r2,zero,860c <main+0x268>
+    85f4:	e73fffc4 	addi	fp,fp,-1
+    85f8:	00000706 	br	8618 <main+0x274>
+            break;
+        case 3:  // Right
+            new_head.y = (head.y == 0) ? MATRIX_H - 1 : head.y - 1;
+    85fc:	b8803fcc 	andi	r2,r23,255
+    8600:	10000426 	beq	r2,zero,8614 <main+0x270>
+    8604:	bdffffc4 	addi	r23,r23,-1
+    8608:	00000306 	br	8618 <main+0x274>
+            break;
+        case 1:  // Left
+            new_head.y = (head.y + 1) % MATRIX_H;
+            break;
+        case 2:  // Up
+            new_head.x = (head.x == 0) ? MATRIX_W - 1 : head.x - 1;
+    860c:	070002c4 	movi	fp,11
+    8610:	00000106 	br	8618 <main+0x274>
+            break;
+        case 3:  // Right
+            new_head.y = (head.y == 0) ? MATRIX_H - 1 : head.y - 1;
+    8614:	05c001c4 	movi	r23,7
+            break;
+    }
+
+    /* Check collision */
+    if (check_collision(new_head)) {
+    8618:	df000005 	stb	fp,0(sp)
+    861c:	ddc00045 	stb	r23,1(sp)
+    8620:	d9000017 	ldw	r4,0(sp)
+    8624:	00080840 	call	8084 <check_collision>
+    8628:	10803fcc 	andi	r2,r2,255
+    862c:	10003b1e 	bne	r2,zero,871c <main+0x378>
+        return 1;  // Game over
+    }
+
+    /* Check if eating food */
+    uint8_t eating = (new_head.x == food.x && new_head.y == food.y);
+    8630:	d0e048c3 	ldbu	r3,-32477(gp)
+    8634:	e0803fcc 	andi	r2,fp,255
+    8638:	10c0271e 	bne	r2,r3,86d8 <main+0x334>
+
+    /* Move snake body */
+    if (eating && snake_len < MAX_SNAKE_LEN) {
+    863c:	d0e04903 	ldbu	r3,-32476(gp)
+    8640:	b8803fcc 	andi	r2,r23,255
+    8644:	10c0241e 	bne	r2,r3,86d8 <main+0x334>
+    8648:	d160018b 	ldhu	r5,-32762(gp)
+    864c:	00c017c4 	movi	r3,95
+    8650:	28bfffcc 	andi	r2,r5,65535
+    8654:	18802036 	bltu	r3,r2,86d8 <main+0x334>
+        /* Grow snake */
+        snake[snake_len] = snake[snake_len - 1];
+    8658:	1087883a 	add	r3,r2,r2
+    865c:	10bfffc4 	addi	r2,r2,-1
+    8660:	1085883a 	add	r2,r2,r2
+    8664:	8085883a 	add	r2,r16,r2
+    8668:	11000003 	ldbu	r4,0(r2)
+    866c:	80c7883a 	add	r3,r16,r3
+        snake_len++;
+    8670:	29400044 	addi	r5,r5,1
+    uint8_t eating = (new_head.x == food.x && new_head.y == food.y);
+
+    /* Move snake body */
+    if (eating && snake_len < MAX_SNAKE_LEN) {
+        /* Grow snake */
+        snake[snake_len] = snake[snake_len - 1];
+    8674:	19000005 	stb	r4,0(r3)
+    8678:	10800043 	ldbu	r2,1(r2)
+        snake_len++;
+    867c:	d160018d 	sth	r5,-32762(gp)
+
+        /* Shift body */
+        for (int i = snake_len - 2; i > 0; i--) {
+    8680:	297fffcc 	andi	r5,r5,65535
+    uint8_t eating = (new_head.x == food.x && new_head.y == food.y);
+
+    /* Move snake body */
+    if (eating && snake_len < MAX_SNAKE_LEN) {
+        /* Grow snake */
+        snake[snake_len] = snake[snake_len - 1];
+    8684:	18800045 	stb	r2,1(r3)
+    8688:	2945883a 	add	r2,r5,r5
+    868c:	10bffe84 	addi	r2,r2,-6
+        snake_len++;
+
+        /* Shift body */
+        for (int i = snake_len - 2; i > 0; i--) {
+    8690:	28ffff84 	addi	r3,r5,-2
+    8694:	8085883a 	add	r2,r16,r2
+    8698:	00c0070e 	bge	zero,r3,86b8 <main+0x314>
+            snake[i] = snake[i - 1];
+    869c:	11000003 	ldbu	r4,0(r2)
+    86a0:	18ffffc4 	addi	r3,r3,-1
+    86a4:	10bfff84 	addi	r2,r2,-2
+    86a8:	11000105 	stb	r4,4(r2)
+    86ac:	110000c3 	ldbu	r4,3(r2)
+    86b0:	11000145 	stb	r4,5(r2)
+    86b4:	003ff806 	br	8698 <_gp+0xffff64c0>
+        }
+
+        printf("Food eaten! Length: %u\n", snake_len);
+    86b8:	01000074 	movhi	r4,1
+    86bc:	21281f04 	addi	r4,r4,-24452
+    86c0:	0008da80 	call	8da8 <printf>
+
+        lcd_show_score(snake_len - 3);
+    86c4:	d120018b 	ldhu	r4,-32762(gp)
+    86c8:	213fff44 	addi	r4,r4,-3
+    86cc:	0008adc0 	call	8adc <lcd_show_score>
+
+        /* Spawn new food */
+        spawn_food();
+    86d0:	00080f00 	call	80f0 <spawn_food>
+    86d4:	00000e06 	br	8710 <main+0x36c>
+    86d8:	d120018b 	ldhu	r4,-32762(gp)
+    } else {
+        /* Normal move */
+        for (int i = snake_len - 1; i > 0; i--) {
+    86dc:	0007883a 	mov	r3,zero
+    86e0:	210b883a 	add	r5,r4,r4
+    86e4:	18c00044 	addi	r3,r3,1
+    86e8:	20c5c83a 	sub	r2,r4,r3
+    86ec:	0080080e 	bge	zero,r2,8710 <main+0x36c>
+    86f0:	28c5c83a 	sub	r2,r5,r3
+    86f4:	10c5c83a 	sub	r2,r2,r3
+    86f8:	8085883a 	add	r2,r16,r2
+            snake[i] = snake[i - 1];
+    86fc:	11bfff83 	ldbu	r6,-2(r2)
+    8700:	11800005 	stb	r6,0(r2)
+    8704:	11bfffc3 	ldbu	r6,-1(r2)
+    8708:	11800045 	stb	r6,1(r2)
+    870c:	003ff506 	br	86e4 <_gp+0xffff650c>
+        }
+    }
+
+    /* Update head */
+    snake[0] = new_head;
+    8710:	87000005 	stb	fp,0(r16)
+    8714:	85c00045 	stb	r23,1(r16)
+    8718:	00001e06 	br	8794 <main+0x3f0>
+            move_counter++;
+            if (move_counter >= current_speed) {
+                if (move_snake()) {
+                    /* Game over - SET THE FLAG */
+                    game_over = 1;
+                    printf("GAME OVER! Final length: %u\n", snake_len);
+    871c:	d160018b 	ldhu	r5,-32762(gp)
+    8720:	01000074 	movhi	r4,1
+        if (!game_over) {
+            move_counter++;
+            if (move_counter >= current_speed) {
+                if (move_snake()) {
+                    /* Game over - SET THE FLAG */
+                    game_over = 1;
+    8724:	00800044 	movi	r2,1
+                    printf("GAME OVER! Final length: %u\n", snake_len);
+    8728:	21282a04 	addi	r4,r4,-24408
+        if (!game_over) {
+            move_counter++;
+            if (move_counter >= current_speed) {
+                if (move_snake()) {
+                    /* Game over - SET THE FLAG */
+                    game_over = 1;
+    872c:	d0a04605 	stb	r2,-32488(gp)
+                    printf("GAME OVER! Final length: %u\n", snake_len);
+    8730:	0008da80 	call	8da8 <printf>
+                    lcd_show_game_over(snake_len - 3);
+    8734:	d120018b 	ldhu	r4,-32762(gp)
+
+                    /* Blink animation */
+                    for (int blink = 0; blink < 6; blink++) {
+    8738:	002f883a 	mov	r23,zero
+        }
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+    873c:	07000404 	movi	fp,16
+            if (move_counter >= current_speed) {
+                if (move_snake()) {
+                    /* Game over - SET THE FLAG */
+                    game_over = 1;
+                    printf("GAME OVER! Final length: %u\n", snake_len);
+                    lcd_show_game_over(snake_len - 3);
+    8740:	213fff44 	addi	r4,r4,-3
+    8744:	0008b340 	call	8b34 <lcd_show_game_over>
+
+                    /* Blink animation */
+                    for (int blink = 0; blink < 6; blink++) {
+                        if (blink % 2 == 0) {
+    8748:	b880004c 	andi	r2,r23,1
+    874c:	1000461e 	bne	r2,zero,8868 <main+0x4c4>
+                            draw_game();
+    8750:	00082ec0 	call	82ec <draw_game>
+    8754:	00c00204 	movi	r3,8
+                        } else {
+                            clear_framebuffer();
+                        }
+
+                        for (uint8_t i = 0; i < MATRIX_H; i++) {
+                            multiplex_display();
+    8758:	d8c00115 	stw	r3,4(sp)
+    875c:	00082380 	call	8238 <multiplex_display>
+                            short_delay(60);
+    8760:	01000f04 	movi	r4,60
+    8764:	000805c0 	call	805c <short_delay>
+    8768:	d8c00117 	ldw	r3,4(sp)
+    876c:	18bfffc4 	addi	r2,r3,-1
+    8770:	1007883a 	mov	r3,r2
+                            draw_game();
+                        } else {
+                            clear_framebuffer();
+                        }
+
+                        for (uint8_t i = 0; i < MATRIX_H; i++) {
+    8774:	10803fcc 	andi	r2,r2,255
+    8778:	103ff71e 	bne	r2,zero,8758 <_gp+0xffff6580>
+                            multiplex_display();
+                            short_delay(60);
+                        }
+                        short_delay(100000);
+    877c:	010000b4 	movhi	r4,2
+    8780:	2121a804 	addi	r4,r4,-31072
+    8784:	000805c0 	call	805c <short_delay>
+                    game_over = 1;
+                    printf("GAME OVER! Final length: %u\n", snake_len);
+                    lcd_show_game_over(snake_len - 3);
+
+                    /* Blink animation */
+                    for (int blink = 0; blink < 6; blink++) {
+    8788:	bdc00044 	addi	r23,r23,1
+    878c:	00800184 	movi	r2,6
+    8790:	b8bfed1e 	bne	r23,r2,8748 <_gp+0xffff6570>
+                    /* current_speed = INITIAL_SPEED;  REMOVE THIS LINE */
+                }
+                move_counter = 0;
+
+                /* Gradually increase speed over time */
+                if (!game_over) {
+    8794:	d0a04603 	ldbu	r2,-32488(gp)
+
+                    /* DON'T call init_game() here - wait for reset button */
+                    /* init_game();  REMOVE THIS LINE */
+                    /* current_speed = INITIAL_SPEED;  REMOVE THIS LINE */
+                }
+                move_counter = 0;
+    8798:	d0204715 	stw	zero,-32484(gp)
+
+                /* Gradually increase speed over time */
+                if (!game_over) {
+    879c:	1000071e 	bne	r2,zero,87bc <main+0x418>
+                    speed_counter++;
+    87a0:	9cc00044 	addi	r19,r19,1
+                    if (speed_counter >= 50 && current_speed > MIN_SPEED) {
+    87a4:	00800c44 	movi	r2,49
+    87a8:	14c0042e 	bgeu	r2,r19,87bc <main+0x418>
+    87ac:	00801404 	movi	r2,80
+    87b0:	1440022e 	bgeu	r2,r17,87bc <main+0x418>
+                        current_speed--;
+    87b4:	8c7fffc4 	addi	r17,r17,-1
+                        speed_counter = 0;
+    87b8:	0027883a 	mov	r19,zero
+                }
+            }
+        }
+
+        /* 3. Check reset button (active-low: 0 = pressed) */
+        uint8_t reset_pressed = IORD_ALTERA_AVALON_PIO_DATA(RESET_BUTTON_BASE) & 0x01;
+    87bc:	00800074 	movhi	r2,1
+    87c0:	10841004 	addi	r2,r2,4160
+    87c4:	10800037 	ldwio	r2,0(r2)
+
+        if (reset_pressed == 0) {  // Active-low: 0 means pressed
+    87c8:	1080004c 	andi	r2,r2,1
+    87cc:	1000191e 	bne	r2,zero,8834 <main+0x490>
+            reset_counter++;
+    87d0:	94800044 	addi	r18,r18,1
+            if (reset_counter > 50) {  // Reset after holding
+    87d4:	00800c84 	movi	r2,50
+    87d8:	1480172e 	bgeu	r2,r18,8838 <main+0x494>
+                printf("\n--- GAME RESET ---\n");
+    87dc:	01000074 	movhi	r4,1
+    87e0:	21282504 	addi	r4,r4,-24428
+    87e4:	0008e740 	call	8e74 <puts>
+                init_game();  /* This sets game_over = 0 */
+    87e8:	00081980 	call	8198 <init_game>
+                /* -------- LCD RESET SCREEN -------- */
+                lcd_clear();
+    87ec:	0008a080 	call	8a08 <lcd_clear>
+                lcd_set_cursor(0,0);
+    87f0:	000b883a 	mov	r5,zero
+    87f4:	0009883a 	mov	r4,zero
+    87f8:	0008a100 	call	8a10 <lcd_set_cursor>
+                lcd_print("Snake Game");
+    87fc:	01000074 	movhi	r4,1
+    8800:	2127ee04 	addi	r4,r4,-24648
+    8804:	0008a400 	call	8a40 <lcd_print>
+                lcd_show_score(0);
+    8808:	0009883a 	mov	r4,zero
+    880c:	0008adc0 	call	8adc <lcd_show_score>
+                /* ---------------------------------- */
+                current_speed = INITIAL_SPEED;
+                speed_counter = 0;
+                reset_counter = 0;
+                next_dir = dir;
+    8810:	d0a04883 	ldbu	r2,-32478(gp)
+    8814:	d0a04845 	stb	r2,-32479(gp)
+                (void)IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE);
+    8818:	00800074 	movhi	r2,1
+    881c:	10841c04 	addi	r2,r2,4208
+    8820:	10800037 	ldwio	r2,0(r2)
+                lcd_set_cursor(0,0);
+                lcd_print("Snake Game");
+                lcd_show_score(0);
+                /* ---------------------------------- */
+                current_speed = INITIAL_SPEED;
+                speed_counter = 0;
+    8824:	0027883a 	mov	r19,zero
+                reset_counter = 0;
+    8828:	0025883a 	mov	r18,zero
+                lcd_clear();
+                lcd_set_cursor(0,0);
+                lcd_print("Snake Game");
+                lcd_show_score(0);
+                /* ---------------------------------- */
+                current_speed = INITIAL_SPEED;
+    882c:	04403c04 	movi	r17,240
+    8830:	00000106 	br	8838 <main+0x494>
+                reset_counter = 0;
+                next_dir = dir;
+                (void)IORD_ALTERA_AVALON_PIO_DATA(DIRECTION_BUTTONS_BASE);
+            }
+        } else {
+            reset_counter = 0;
+    8834:	0025883a 	mov	r18,zero
+        }
+
+        /* 4. Draw game */
+        draw_game();
+    8838:	00082ec0 	call	82ec <draw_game>
+    883c:	05c00204 	movi	r23,8
+
+        /* 5. Multiplex display with good brightness */
+        for (uint8_t i = 0; i < MATRIX_H; i++) {
+            multiplex_display();
+    8840:	00082380 	call	8238 <multiplex_display>
+            short_delay(80);  // Good brightness
+    8844:	01001404 	movi	r4,80
+    8848:	000805c0 	call	805c <short_delay>
+    884c:	b8bfffc4 	addi	r2,r23,-1
+    8850:	102f883a 	mov	r23,r2
+
+        /* 4. Draw game */
+        draw_game();
+
+        /* 5. Multiplex display with good brightness */
+        for (uint8_t i = 0; i < MATRIX_H; i++) {
+    8854:	10803fcc 	andi	r2,r2,255
+    8858:	103ff91e 	bne	r2,zero,8840 <_gp+0xffff6668>
+            multiplex_display();
+            short_delay(80);  // Good brightness
+        }
+
+        /* 6. Loop delay - balanced for good responsiveness */
+        short_delay(100);
+    885c:	01001904 	movi	r4,100
+    8860:	000805c0 	call	805c <short_delay>
+    }
+    8864:	003f1506 	br	84bc <_gp+0xffff62e4>
+    8868:	0005883a 	mov	r2,zero
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+        frame_buffer[i] = 0;
+    886c:	1587883a 	add	r3,r2,r22
+    8870:	1800000d 	sth	zero,0(r3)
+    8874:	10800084 	addi	r2,r2,2
+        }
+    }
+}
+
+static void clear_framebuffer(void) {
+    for (int i = 0; i < MATRIX_H; i++) {
+    8878:	173ffc1e 	bne	r2,fp,886c <_gp+0xffff6694>
+    887c:	003fb506 	br	8754 <_gp+0xffff657c>
+
+00008880 <lcd_send_byte>:
+    lcd_delay();
+    lcd_write(lcd_state & ~LCD_CLK);
+}
+
+static void lcd_send_byte(uint8_t data)
+{
+    8880:	00c00074 	movhi	r3,1
+    8884:	deffff04 	addi	sp,sp,-4
+    8888:	01400204 	movi	r5,8
+    888c:	18c40c04 	addi	r3,r3,4144
+    8890:	023ffdc4 	movi	r8,-9
+static uint8_t lcd_state = LCD_CS;
+
+/* small delay */
+static void lcd_delay(void)
+{
+    for(volatile int i=0;i<50;i++);
+    8894:	02400c44 	movi	r9,49
+    8898:	01fffec4 	movi	r7,-5
+
+static void lcd_send_byte(uint8_t data)
+{
+    for(int i=0;i<8;i++)
+    {
+        if(data & 0x80)
+    889c:	21803fcc 	andi	r6,r4,255
+    88a0:	3180201c 	xori	r6,r6,128
+    88a4:	31bfe004 	addi	r6,r6,-128
+    88a8:	d0a00203 	ldbu	r2,-32760(gp)
+    88ac:	3000020e 	bge	r6,zero,88b8 <lcd_send_byte+0x38>
+            lcd_write(lcd_state | LCD_SI);
+    88b0:	10800214 	ori	r2,r2,8
+    88b4:	00000106 	br	88bc <lcd_send_byte+0x3c>
+    88b8:	4084703a 	and	r2,r8,r2
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    88bc:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    88c0:	10803fcc 	andi	r2,r2,255
+    88c4:	18800035 	stwio	r2,0(r3)
+}
+
+static void lcd_clock(void)
+{
+    lcd_write(lcd_state | LCD_CLK);
+    88c8:	d0a00203 	ldbu	r2,-32760(gp)
+    88cc:	10800114 	ori	r2,r2,4
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    88d0:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    88d4:	10803fcc 	andi	r2,r2,255
+    88d8:	18800035 	stwio	r2,0(r3)
+static uint8_t lcd_state = LCD_CS;
+
+/* small delay */
+static void lcd_delay(void)
+{
+    for(volatile int i=0;i<50;i++);
+    88dc:	d8000015 	stw	zero,0(sp)
+    88e0:	d8800017 	ldw	r2,0(sp)
+    88e4:	48800416 	blt	r9,r2,88f8 <lcd_send_byte+0x78>
+    88e8:	d8800017 	ldw	r2,0(sp)
+    88ec:	10800044 	addi	r2,r2,1
+    88f0:	d8800015 	stw	r2,0(sp)
+    88f4:	003ffa06 	br	88e0 <_gp+0xffff6708>
+    88f8:	d0a00203 	ldbu	r2,-32760(gp)
+    88fc:	11c4703a 	and	r2,r2,r7
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8900:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8904:	10803fcc 	andi	r2,r2,255
+    8908:	18800035 	stwio	r2,0(r3)
+    890c:	297fffc4 	addi	r5,r5,-1
+        else
+            lcd_write(lcd_state & ~LCD_SI);
+
+        lcd_clock();
+
+        data <<=1;
+    8910:	2109883a 	add	r4,r4,r4
+    lcd_write(lcd_state & ~LCD_CLK);
+}
+
+static void lcd_send_byte(uint8_t data)
+{
+    for(int i=0;i<8;i++)
+    8914:	283fe11e 	bne	r5,zero,889c <_gp+0xffff66c4>
+
+        lcd_clock();
+
+        data <<=1;
+    }
+}
+    8918:	dec00104 	addi	sp,sp,4
+    891c:	f800283a 	ret
+
+00008920 <lcd_cmd>:
+
+static void lcd_cmd(uint8_t cmd)
+{
+    8920:	d0e00203 	ldbu	r3,-32760(gp)
+    8924:	defffe04 	addi	sp,sp,-8
+    8928:	00bfff84 	movi	r2,-2
+    892c:	1884703a 	and	r2,r3,r2
+    8930:	dc000015 	stw	r16,0(sp)
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8934:	04000074 	movhi	r16,1
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8938:	d0a00205 	stb	r2,-32760(gp)
+        data <<=1;
+    }
+}
+
+static void lcd_cmd(uint8_t cmd)
+{
+    893c:	dfc00115 	stw	ra,4(sp)
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8940:	10803fcc 	andi	r2,r2,255
+    8944:	84040c04 	addi	r16,r16,4144
+    8948:	80800035 	stwio	r2,0(r16)
+    894c:	d0e00203 	ldbu	r3,-32760(gp)
+    8950:	00bfff44 	movi	r2,-3
+    8954:	1884703a 	and	r2,r3,r2
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8958:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    895c:	10803fcc 	andi	r2,r2,255
+    8960:	80800035 	stwio	r2,0(r16)
+static void lcd_cmd(uint8_t cmd)
+{
+    lcd_write(lcd_state & ~LCD_RS);
+    lcd_write(lcd_state & ~LCD_CS);
+
+    lcd_send_byte(cmd);
+    8964:	21003fcc 	andi	r4,r4,255
+    8968:	00088800 	call	8880 <lcd_send_byte>
+
+    lcd_write(lcd_state | LCD_CS);
+    896c:	d0a00203 	ldbu	r2,-32760(gp)
+    8970:	10800094 	ori	r2,r2,2
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8974:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8978:	10803fcc 	andi	r2,r2,255
+    897c:	80800035 	stwio	r2,0(r16)
+    lcd_write(lcd_state & ~LCD_CS);
+
+    lcd_send_byte(cmd);
+
+    lcd_write(lcd_state | LCD_CS);
+}
+    8980:	dfc00117 	ldw	ra,4(sp)
+    8984:	dc000017 	ldw	r16,0(sp)
+    8988:	dec00204 	addi	sp,sp,8
+    898c:	f800283a 	ret
+
+00008990 <lcd_init>:
+    lcd_write(lcd_state | LCD_CS);
+}
+
+/* LCD initialization sequence for DOGM163 */
+void lcd_init(void)
+{
+    8990:	defffe04 	addi	sp,sp,-8
+    for(volatile int i=0;i<200000;i++);
+    8994:	00c000f4 	movhi	r3,3
+    lcd_write(lcd_state | LCD_CS);
+}
+
+/* LCD initialization sequence for DOGM163 */
+void lcd_init(void)
+{
+    8998:	dfc00115 	stw	ra,4(sp)
+    for(volatile int i=0;i<200000;i++);
+    899c:	d8000015 	stw	zero,0(sp)
+    89a0:	18c34fc4 	addi	r3,r3,3391
+    89a4:	d8800017 	ldw	r2,0(sp)
+    89a8:	18800416 	blt	r3,r2,89bc <lcd_init+0x2c>
+    89ac:	d8800017 	ldw	r2,0(sp)
+    89b0:	10800044 	addi	r2,r2,1
+    89b4:	d8800015 	stw	r2,0(sp)
+    89b8:	003ffa06 	br	89a4 <_gp+0xffff67cc>
+
+    lcd_cmd(0x39);
+    89bc:	01000e44 	movi	r4,57
+    89c0:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x14);
+    89c4:	01000504 	movi	r4,20
+    89c8:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x55);
+    89cc:	01001544 	movi	r4,85
+    89d0:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x6D);
+    89d4:	01001b44 	movi	r4,109
+    89d8:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x78);
+    89dc:	01001e04 	movi	r4,120
+    89e0:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x38);
+    89e4:	01000e04 	movi	r4,56
+    89e8:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x0C);
+    89ec:	01000304 	movi	r4,12
+    89f0:	00089200 	call	8920 <lcd_cmd>
+    lcd_cmd(0x01);
+    89f4:	01000044 	movi	r4,1
+    89f8:	00089200 	call	8920 <lcd_cmd>
+}
+    89fc:	dfc00117 	ldw	ra,4(sp)
+    8a00:	dec00204 	addi	sp,sp,8
+    8a04:	f800283a 	ret
+
+00008a08 <lcd_clear>:
+
+void lcd_clear(void)
+{
+    lcd_cmd(0x01);
+    8a08:	01000044 	movi	r4,1
+    8a0c:	00089201 	jmpi	8920 <lcd_cmd>
+
+00008a10 <lcd_set_cursor>:
+/* cursor positioning */
+void lcd_set_cursor(uint8_t col, uint8_t row)
+{
+    uint8_t addr;
+
+    if(row == 0)
+    8a10:	29403fcc 	andi	r5,r5,255
+    lcd_cmd(0x01);
+}
+
+/* cursor positioning */
+void lcd_set_cursor(uint8_t col, uint8_t row)
+{
+    8a14:	2007883a 	mov	r3,r4
+    uint8_t addr;
+
+    if(row == 0)
+    8a18:	28000526 	beq	r5,zero,8a30 <lcd_set_cursor+0x20>
+        addr = 0x00 + col;
+    else if(row == 1)
+    8a1c:	00800044 	movi	r2,1
+    8a20:	2880021e 	bne	r5,r2,8a2c <lcd_set_cursor+0x1c>
+        addr = 0x10 + col;
+    8a24:	20c00404 	addi	r3,r4,16
+    8a28:	00000106 	br	8a30 <lcd_set_cursor+0x20>
+    else
+        addr = 0x20 + col;
+    8a2c:	20c00804 	addi	r3,r4,32
+
+    lcd_cmd(0x80 | addr);
+    8a30:	00bfe004 	movi	r2,-128
+    8a34:	1888b03a 	or	r4,r3,r2
+    8a38:	21003fcc 	andi	r4,r4,255
+    8a3c:	00089201 	jmpi	8920 <lcd_cmd>
+
+00008a40 <lcd_print>:
+}
+
+void lcd_print(const char *text)
+{
+    8a40:	defffc04 	addi	sp,sp,-16
+    8a44:	dc400115 	stw	r17,4(sp)
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8a48:	04400074 	movhi	r17,1
+
+    lcd_cmd(0x80 | addr);
+}
+
+void lcd_print(const char *text)
+{
+    8a4c:	dc800215 	stw	r18,8(sp)
+    8a50:	dc000015 	stw	r16,0(sp)
+    8a54:	dfc00315 	stw	ra,12(sp)
+    8a58:	2021883a 	mov	r16,r4
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8a5c:	8c440c04 	addi	r17,r17,4144
+    8a60:	04bfff44 	movi	r18,-3
+    lcd_cmd(0x80 | addr);
+}
+
+void lcd_print(const char *text)
+{
+    while(*text)
+    8a64:	81000003 	ldbu	r4,0(r16)
+    8a68:	20803fcc 	andi	r2,r4,255
+    8a6c:	1080201c 	xori	r2,r2,128
+    8a70:	10bfe004 	addi	r2,r2,-128
+    8a74:	10001326 	beq	r2,zero,8ac4 <lcd_print+0x84>
+    lcd_write(lcd_state | LCD_CS);
+}
+
+static void lcd_data(uint8_t data)
+{
+    lcd_write(lcd_state | LCD_RS);
+    8a78:	d0a00203 	ldbu	r2,-32760(gp)
+
+void lcd_print(const char *text)
+{
+    while(*text)
+    {
+        lcd_data(*text++);
+    8a7c:	84000044 	addi	r16,r16,1
+    lcd_write(lcd_state | LCD_CS);
+}
+
+static void lcd_data(uint8_t data)
+{
+    lcd_write(lcd_state | LCD_RS);
+    8a80:	10800054 	ori	r2,r2,1
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8a84:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8a88:	10803fcc 	andi	r2,r2,255
+    8a8c:	88800035 	stwio	r2,0(r17)
+    8a90:	d0a00203 	ldbu	r2,-32760(gp)
+    8a94:	1484703a 	and	r2,r2,r18
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8a98:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8a9c:	10803fcc 	andi	r2,r2,255
+    8aa0:	88800035 	stwio	r2,0(r17)
+static void lcd_data(uint8_t data)
+{
+    lcd_write(lcd_state | LCD_RS);
+    lcd_write(lcd_state & ~LCD_CS);
+
+    lcd_send_byte(data);
+    8aa4:	21003fcc 	andi	r4,r4,255
+    8aa8:	00088800 	call	8880 <lcd_send_byte>
+
+    lcd_write(lcd_state | LCD_CS);
+    8aac:	d0a00203 	ldbu	r2,-32760(gp)
+    8ab0:	10800094 	ori	r2,r2,2
+    for(volatile int i=0;i<50;i++);
+}
+
+static void lcd_write(uint8_t value)
+{
+    lcd_state = value;
+    8ab4:	d0a00205 	stb	r2,-32760(gp)
+    IOWR_ALTERA_AVALON_PIO_DATA(LCD_PINS_BASE, lcd_state);
+    8ab8:	10803fcc 	andi	r2,r2,255
+    8abc:	88800035 	stwio	r2,0(r17)
+    8ac0:	003fe806 	br	8a64 <_gp+0xffff688c>
+{
+    while(*text)
+    {
+        lcd_data(*text++);
+    }
+}
+    8ac4:	dfc00317 	ldw	ra,12(sp)
+    8ac8:	dc800217 	ldw	r18,8(sp)
+    8acc:	dc400117 	ldw	r17,4(sp)
+    8ad0:	dc000017 	ldw	r16,0(sp)
+    8ad4:	dec00404 	addi	sp,sp,16
+    8ad8:	f800283a 	ret
+
+00008adc <lcd_show_score>:
+
+/* show score */
+void lcd_show_score(int score)
+{
+    8adc:	defffa04 	addi	sp,sp,-24
+    char buffer[16];
+
+    sprintf(buffer,"Score:%d",score);
+    8ae0:	01400074 	movhi	r5,1
+    8ae4:	200d883a 	mov	r6,r4
+    8ae8:	29683204 	addi	r5,r5,-24376
+    8aec:	d809883a 	mov	r4,sp
+    }
+}
+
+/* show score */
+void lcd_show_score(int score)
+{
+    8af0:	dfc00515 	stw	ra,20(sp)
+    8af4:	dc000415 	stw	r16,16(sp)
+    char buffer[16];
+
+    sprintf(buffer,"Score:%d",score);
+    8af8:	0008eec0 	call	8eec <sprintf>
+    else if(row == 1)
+        addr = 0x10 + col;
+    else
+        addr = 0x20 + col;
+
+    lcd_cmd(0x80 | addr);
+    8afc:	04002404 	movi	r16,144
+    8b00:	8009883a 	mov	r4,r16
+    8b04:	00089200 	call	8920 <lcd_cmd>
+    char buffer[16];
+
+    sprintf(buffer,"Score:%d",score);
+
+    lcd_set_cursor(0,1);
+    lcd_print("                ");   /* clear line */
+    8b08:	01000074 	movhi	r4,1
+    8b0c:	21283504 	addi	r4,r4,-24364
+    8b10:	0008a400 	call	8a40 <lcd_print>
+    else if(row == 1)
+        addr = 0x10 + col;
+    else
+        addr = 0x20 + col;
+
+    lcd_cmd(0x80 | addr);
+    8b14:	8009883a 	mov	r4,r16
+    8b18:	00089200 	call	8920 <lcd_cmd>
+
+    lcd_set_cursor(0,1);
+    lcd_print("                ");   /* clear line */
+
+    lcd_set_cursor(0,1);
+    lcd_print(buffer);
+    8b1c:	d809883a 	mov	r4,sp
+    8b20:	0008a400 	call	8a40 <lcd_print>
+}
+    8b24:	dfc00517 	ldw	ra,20(sp)
+    8b28:	dc000417 	ldw	r16,16(sp)
+    8b2c:	dec00604 	addi	sp,sp,24
+    8b30:	f800283a 	ret
+
+00008b34 <lcd_show_game_over>:
+
+/* show game over */
+void lcd_show_game_over(int score)
+{
+    8b34:	defffa04 	addi	sp,sp,-24
+    8b38:	dfc00515 	stw	ra,20(sp)
+    8b3c:	dc000415 	stw	r16,16(sp)
+    8b40:	2021883a 	mov	r16,r4
+    lcd_clear();
+    8b44:	0008a080 	call	8a08 <lcd_clear>
+    else if(row == 1)
+        addr = 0x10 + col;
+    else
+        addr = 0x20 + col;
+
+    lcd_cmd(0x80 | addr);
+    8b48:	01002004 	movi	r4,128
+    8b4c:	00089200 	call	8920 <lcd_cmd>
+void lcd_show_game_over(int score)
+{
+    lcd_clear();
+
+    lcd_set_cursor(0,0);
+    lcd_print("GAME OVER");
+    8b50:	01000074 	movhi	r4,1
+    8b54:	21283a04 	addi	r4,r4,-24344
+    8b58:	0008a400 	call	8a40 <lcd_print>
+
+    char buffer[16];
+    sprintf(buffer,"Score:%d",score);
+    8b5c:	01400074 	movhi	r5,1
+    8b60:	800d883a 	mov	r6,r16
+    8b64:	29683204 	addi	r5,r5,-24376
+    8b68:	d809883a 	mov	r4,sp
+    8b6c:	0008eec0 	call	8eec <sprintf>
+    else if(row == 1)
+        addr = 0x10 + col;
+    else
+        addr = 0x20 + col;
+
+    lcd_cmd(0x80 | addr);
+    8b70:	01002404 	movi	r4,144
+    8b74:	00089200 	call	8920 <lcd_cmd>
+
+    char buffer[16];
+    sprintf(buffer,"Score:%d",score);
+
+    lcd_set_cursor(0,1);
+    lcd_print(buffer);
+    8b78:	d809883a 	mov	r4,sp
+    8b7c:	0008a400 	call	8a40 <lcd_print>
+}
+    8b80:	dfc00517 	ldw	ra,20(sp)
+    8b84:	dc000417 	ldw	r16,16(sp)
+    8b88:	dec00604 	addi	sp,sp,24
+    8b8c:	f800283a 	ret
+
+00008b90 <__divsi3>:
+    8b90:	20001b16 	blt	r4,zero,8c00 <__divsi3+0x70>
+    8b94:	000f883a 	mov	r7,zero
+    8b98:	28001616 	blt	r5,zero,8bf4 <__divsi3+0x64>
+    8b9c:	200d883a 	mov	r6,r4
+    8ba0:	29001a2e 	bgeu	r5,r4,8c0c <__divsi3+0x7c>
+    8ba4:	00800804 	movi	r2,32
+    8ba8:	00c00044 	movi	r3,1
+    8bac:	00000106 	br	8bb4 <__divsi3+0x24>
+    8bb0:	10000d26 	beq	r2,zero,8be8 <__divsi3+0x58>
+    8bb4:	294b883a 	add	r5,r5,r5
+    8bb8:	10bfffc4 	addi	r2,r2,-1
+    8bbc:	18c7883a 	add	r3,r3,r3
+    8bc0:	293ffb36 	bltu	r5,r4,8bb0 <_gp+0xffff69d8>
+    8bc4:	0005883a 	mov	r2,zero
+    8bc8:	18000726 	beq	r3,zero,8be8 <__divsi3+0x58>
+    8bcc:	0005883a 	mov	r2,zero
+    8bd0:	31400236 	bltu	r6,r5,8bdc <__divsi3+0x4c>
+    8bd4:	314dc83a 	sub	r6,r6,r5
+    8bd8:	10c4b03a 	or	r2,r2,r3
+    8bdc:	1806d07a 	srli	r3,r3,1
+    8be0:	280ad07a 	srli	r5,r5,1
+    8be4:	183ffa1e 	bne	r3,zero,8bd0 <_gp+0xffff69f8>
+    8be8:	38000126 	beq	r7,zero,8bf0 <__divsi3+0x60>
+    8bec:	0085c83a 	sub	r2,zero,r2
+    8bf0:	f800283a 	ret
+    8bf4:	014bc83a 	sub	r5,zero,r5
+    8bf8:	39c0005c 	xori	r7,r7,1
+    8bfc:	003fe706 	br	8b9c <_gp+0xffff69c4>
+    8c00:	0109c83a 	sub	r4,zero,r4
+    8c04:	01c00044 	movi	r7,1
+    8c08:	003fe306 	br	8b98 <_gp+0xffff69c0>
+    8c0c:	00c00044 	movi	r3,1
+    8c10:	003fee06 	br	8bcc <_gp+0xffff69f4>
+
+00008c14 <__modsi3>:
+    8c14:	20001716 	blt	r4,zero,8c74 <__modsi3+0x60>
+    8c18:	000f883a 	mov	r7,zero
+    8c1c:	2005883a 	mov	r2,r4
+    8c20:	28001216 	blt	r5,zero,8c6c <__modsi3+0x58>
+    8c24:	2900162e 	bgeu	r5,r4,8c80 <__modsi3+0x6c>
+    8c28:	01800804 	movi	r6,32
+    8c2c:	00c00044 	movi	r3,1
+    8c30:	00000106 	br	8c38 <__modsi3+0x24>
+    8c34:	30000a26 	beq	r6,zero,8c60 <__modsi3+0x4c>
+    8c38:	294b883a 	add	r5,r5,r5
+    8c3c:	31bfffc4 	addi	r6,r6,-1
+    8c40:	18c7883a 	add	r3,r3,r3
+    8c44:	293ffb36 	bltu	r5,r4,8c34 <_gp+0xffff6a5c>
+    8c48:	18000526 	beq	r3,zero,8c60 <__modsi3+0x4c>
+    8c4c:	1806d07a 	srli	r3,r3,1
+    8c50:	11400136 	bltu	r2,r5,8c58 <__modsi3+0x44>
+    8c54:	1145c83a 	sub	r2,r2,r5
+    8c58:	280ad07a 	srli	r5,r5,1
+    8c5c:	183ffb1e 	bne	r3,zero,8c4c <_gp+0xffff6a74>
+    8c60:	38000126 	beq	r7,zero,8c68 <__modsi3+0x54>
+    8c64:	0085c83a 	sub	r2,zero,r2
+    8c68:	f800283a 	ret
+    8c6c:	014bc83a 	sub	r5,zero,r5
+    8c70:	003fec06 	br	8c24 <_gp+0xffff6a4c>
+    8c74:	0109c83a 	sub	r4,zero,r4
+    8c78:	01c00044 	movi	r7,1
+    8c7c:	003fe706 	br	8c1c <_gp+0xffff6a44>
+    8c80:	00c00044 	movi	r3,1
+    8c84:	003ff106 	br	8c4c <_gp+0xffff6a74>
+
+00008c88 <__udivsi3>:
+    8c88:	200d883a 	mov	r6,r4
+    8c8c:	2900152e 	bgeu	r5,r4,8ce4 <__udivsi3+0x5c>
+    8c90:	28001416 	blt	r5,zero,8ce4 <__udivsi3+0x5c>
+    8c94:	00800804 	movi	r2,32
+    8c98:	00c00044 	movi	r3,1
+    8c9c:	00000206 	br	8ca8 <__udivsi3+0x20>
+    8ca0:	10000e26 	beq	r2,zero,8cdc <__udivsi3+0x54>
+    8ca4:	28000516 	blt	r5,zero,8cbc <__udivsi3+0x34>
+    8ca8:	294b883a 	add	r5,r5,r5
+    8cac:	10bfffc4 	addi	r2,r2,-1
+    8cb0:	18c7883a 	add	r3,r3,r3
+    8cb4:	293ffa36 	bltu	r5,r4,8ca0 <_gp+0xffff6ac8>
+    8cb8:	18000826 	beq	r3,zero,8cdc <__udivsi3+0x54>
+    8cbc:	0005883a 	mov	r2,zero
+    8cc0:	31400236 	bltu	r6,r5,8ccc <__udivsi3+0x44>
+    8cc4:	314dc83a 	sub	r6,r6,r5
+    8cc8:	10c4b03a 	or	r2,r2,r3
+    8ccc:	1806d07a 	srli	r3,r3,1
+    8cd0:	280ad07a 	srli	r5,r5,1
+    8cd4:	183ffa1e 	bne	r3,zero,8cc0 <_gp+0xffff6ae8>
+    8cd8:	f800283a 	ret
+    8cdc:	0005883a 	mov	r2,zero
+    8ce0:	f800283a 	ret
+    8ce4:	00c00044 	movi	r3,1
+    8ce8:	003ff406 	br	8cbc <_gp+0xffff6ae4>
+
+00008cec <__umodsi3>:
+    8cec:	2005883a 	mov	r2,r4
+    8cf0:	2900122e 	bgeu	r5,r4,8d3c <__umodsi3+0x50>
+    8cf4:	28001116 	blt	r5,zero,8d3c <__umodsi3+0x50>
+    8cf8:	01800804 	movi	r6,32
+    8cfc:	00c00044 	movi	r3,1
+    8d00:	00000206 	br	8d0c <__umodsi3+0x20>
+    8d04:	30000c26 	beq	r6,zero,8d38 <__umodsi3+0x4c>
+    8d08:	28000516 	blt	r5,zero,8d20 <__umodsi3+0x34>
+    8d0c:	294b883a 	add	r5,r5,r5
+    8d10:	31bfffc4 	addi	r6,r6,-1
+    8d14:	18c7883a 	add	r3,r3,r3
+    8d18:	293ffa36 	bltu	r5,r4,8d04 <_gp+0xffff6b2c>
+    8d1c:	18000626 	beq	r3,zero,8d38 <__umodsi3+0x4c>
+    8d20:	1806d07a 	srli	r3,r3,1
+    8d24:	11400136 	bltu	r2,r5,8d2c <__umodsi3+0x40>
+    8d28:	1145c83a 	sub	r2,r2,r5
+    8d2c:	280ad07a 	srli	r5,r5,1
+    8d30:	183ffb1e 	bne	r3,zero,8d20 <_gp+0xffff6b48>
+    8d34:	f800283a 	ret
+    8d38:	f800283a 	ret
+    8d3c:	00c00044 	movi	r3,1
+    8d40:	003ff706 	br	8d20 <_gp+0xffff6b48>
+
+00008d44 <__mulsi3>:
+    8d44:	0005883a 	mov	r2,zero
+    8d48:	20000726 	beq	r4,zero,8d68 <__mulsi3+0x24>
+    8d4c:	20c0004c 	andi	r3,r4,1
+    8d50:	2008d07a 	srli	r4,r4,1
+    8d54:	18000126 	beq	r3,zero,8d5c <__mulsi3+0x18>
+    8d58:	1145883a 	add	r2,r2,r5
+    8d5c:	294b883a 	add	r5,r5,r5
+    8d60:	203ffa1e 	bne	r4,zero,8d4c <_gp+0xffff6b74>
+    8d64:	f800283a 	ret
+    8d68:	f800283a 	ret
+
+00008d6c <_printf_r>:
+    8d6c:	defffd04 	addi	sp,sp,-12
+    8d70:	dfc00015 	stw	ra,0(sp)
+    8d74:	d9800115 	stw	r6,4(sp)
+    8d78:	d9c00215 	stw	r7,8(sp)
+    8d7c:	20c00217 	ldw	r3,8(r4)
+    8d80:	01800074 	movhi	r6,1
+    8d84:	31a6ba04 	addi	r6,r6,-25880
+    8d88:	19800115 	stw	r6,4(r3)
+    8d8c:	280d883a 	mov	r6,r5
+    8d90:	21400217 	ldw	r5,8(r4)
+    8d94:	d9c00104 	addi	r7,sp,4
+    8d98:	00095a00 	call	95a0 <___vfprintf_internal_r>
+    8d9c:	dfc00017 	ldw	ra,0(sp)
+    8da0:	dec00304 	addi	sp,sp,12
+    8da4:	f800283a 	ret
+
+00008da8 <printf>:
+    8da8:	defffc04 	addi	sp,sp,-16
+    8dac:	dfc00015 	stw	ra,0(sp)
+    8db0:	d9400115 	stw	r5,4(sp)
+    8db4:	d9800215 	stw	r6,8(sp)
+    8db8:	d9c00315 	stw	r7,12(sp)
+    8dbc:	00800074 	movhi	r2,1
+    8dc0:	10a87a04 	addi	r2,r2,-24088
+    8dc4:	10800017 	ldw	r2,0(r2)
+    8dc8:	01400074 	movhi	r5,1
+    8dcc:	2966ba04 	addi	r5,r5,-25880
+    8dd0:	10c00217 	ldw	r3,8(r2)
+    8dd4:	d9800104 	addi	r6,sp,4
+    8dd8:	19400115 	stw	r5,4(r3)
+    8ddc:	200b883a 	mov	r5,r4
+    8de0:	11000217 	ldw	r4,8(r2)
+    8de4:	0009acc0 	call	9acc <__vfprintf_internal>
+    8de8:	dfc00017 	ldw	ra,0(sp)
+    8dec:	dec00404 	addi	sp,sp,16
+    8df0:	f800283a 	ret
+
+00008df4 <_puts_r>:
+    8df4:	defffd04 	addi	sp,sp,-12
+    8df8:	dc000015 	stw	r16,0(sp)
+    8dfc:	2021883a 	mov	r16,r4
+    8e00:	2809883a 	mov	r4,r5
+    8e04:	dfc00215 	stw	ra,8(sp)
+    8e08:	dc400115 	stw	r17,4(sp)
+    8e0c:	2823883a 	mov	r17,r5
+    8e10:	0008f640 	call	8f64 <strlen>
+    8e14:	81400217 	ldw	r5,8(r16)
+    8e18:	01000074 	movhi	r4,1
+    8e1c:	2126ba04 	addi	r4,r4,-25880
+    8e20:	29000115 	stw	r4,4(r5)
+    8e24:	100f883a 	mov	r7,r2
+    8e28:	880d883a 	mov	r6,r17
+    8e2c:	8009883a 	mov	r4,r16
+    8e30:	0009ae80 	call	9ae8 <__sfvwrite_small_dev>
+    8e34:	00ffffc4 	movi	r3,-1
+    8e38:	10c00926 	beq	r2,r3,8e60 <_puts_r+0x6c>
+    8e3c:	81400217 	ldw	r5,8(r16)
+    8e40:	01800074 	movhi	r6,1
+    8e44:	01c00044 	movi	r7,1
+    8e48:	28800117 	ldw	r2,4(r5)
+    8e4c:	31a83d04 	addi	r6,r6,-24332
+    8e50:	8009883a 	mov	r4,r16
+    8e54:	103ee83a 	callr	r2
+    8e58:	10bfffe0 	cmpeqi	r2,r2,-1
+    8e5c:	0085c83a 	sub	r2,zero,r2
+    8e60:	dfc00217 	ldw	ra,8(sp)
+    8e64:	dc400117 	ldw	r17,4(sp)
+    8e68:	dc000017 	ldw	r16,0(sp)
+    8e6c:	dec00304 	addi	sp,sp,12
+    8e70:	f800283a 	ret
+
+00008e74 <puts>:
+    8e74:	00800074 	movhi	r2,1
+    8e78:	10a87a04 	addi	r2,r2,-24088
+    8e7c:	200b883a 	mov	r5,r4
+    8e80:	11000017 	ldw	r4,0(r2)
+    8e84:	0008df41 	jmpi	8df4 <_puts_r>
+
+00008e88 <_sprintf_r>:
+    8e88:	defff704 	addi	sp,sp,-36
+    8e8c:	dfc00715 	stw	ra,28(sp)
+    8e90:	d9c00815 	stw	r7,32(sp)
+    8e94:	00808204 	movi	r2,520
+    8e98:	d880000d 	sth	r2,0(sp)
+    8e9c:	00a00034 	movhi	r2,32768
+    8ea0:	10bfffc4 	addi	r2,r2,-1
+    8ea4:	d8800515 	stw	r2,20(sp)
+    8ea8:	d8800315 	stw	r2,12(sp)
+    8eac:	00bfffc4 	movi	r2,-1
+    8eb0:	d880008d 	sth	r2,2(sp)
+    8eb4:	00800074 	movhi	r2,1
+    8eb8:	d9400415 	stw	r5,16(sp)
+    8ebc:	d9400215 	stw	r5,8(sp)
+    8ec0:	10a6e804 	addi	r2,r2,-25696
+    8ec4:	d9c00804 	addi	r7,sp,32
+    8ec8:	d80b883a 	mov	r5,sp
+    8ecc:	d8800115 	stw	r2,4(sp)
+    8ed0:	d8000615 	stw	zero,24(sp)
+    8ed4:	0008fec0 	call	8fec <___svfprintf_internal_r>
+    8ed8:	d8c00417 	ldw	r3,16(sp)
+    8edc:	18000005 	stb	zero,0(r3)
+    8ee0:	dfc00717 	ldw	ra,28(sp)
+    8ee4:	dec00904 	addi	sp,sp,36
+    8ee8:	f800283a 	ret
+
+00008eec <sprintf>:
+    8eec:	defff604 	addi	sp,sp,-40
+    8ef0:	dfc00715 	stw	ra,28(sp)
+    8ef4:	d9800815 	stw	r6,32(sp)
+    8ef8:	d9c00915 	stw	r7,36(sp)
+    8efc:	00808204 	movi	r2,520
+    8f00:	d880000d 	sth	r2,0(sp)
+    8f04:	00a00034 	movhi	r2,32768
+    8f08:	10bfffc4 	addi	r2,r2,-1
+    8f0c:	d8800515 	stw	r2,20(sp)
+    8f10:	d8800315 	stw	r2,12(sp)
+    8f14:	00bfffc4 	movi	r2,-1
+    8f18:	d880008d 	sth	r2,2(sp)
+    8f1c:	00800074 	movhi	r2,1
+    8f20:	10a6e804 	addi	r2,r2,-25696
+    8f24:	d8800115 	stw	r2,4(sp)
+    8f28:	00800074 	movhi	r2,1
+    8f2c:	10a87a04 	addi	r2,r2,-24088
+    8f30:	d9000415 	stw	r4,16(sp)
+    8f34:	d9000215 	stw	r4,8(sp)
+    8f38:	11000017 	ldw	r4,0(r2)
+    8f3c:	280d883a 	mov	r6,r5
+    8f40:	d9c00804 	addi	r7,sp,32
+    8f44:	d80b883a 	mov	r5,sp
+    8f48:	d8000615 	stw	zero,24(sp)
+    8f4c:	0008fec0 	call	8fec <___svfprintf_internal_r>
+    8f50:	d8c00417 	ldw	r3,16(sp)
+    8f54:	18000005 	stb	zero,0(r3)
+    8f58:	dfc00717 	ldw	ra,28(sp)
+    8f5c:	dec00a04 	addi	sp,sp,40
+    8f60:	f800283a 	ret
+
+00008f64 <strlen>:
+    8f64:	2005883a 	mov	r2,r4
+    8f68:	10c00007 	ldb	r3,0(r2)
+    8f6c:	18000226 	beq	r3,zero,8f78 <strlen+0x14>
+    8f70:	10800044 	addi	r2,r2,1
+    8f74:	003ffc06 	br	8f68 <_gp+0xffff6d90>
+    8f78:	1105c83a 	sub	r2,r2,r4
+    8f7c:	f800283a 	ret
+
+00008f80 <print_repeat>:
+    8f80:	defffb04 	addi	sp,sp,-20
+    8f84:	dc800315 	stw	r18,12(sp)
+    8f88:	dc400215 	stw	r17,8(sp)
+    8f8c:	dc000115 	stw	r16,4(sp)
+    8f90:	dfc00415 	stw	ra,16(sp)
+    8f94:	2025883a 	mov	r18,r4
+    8f98:	2823883a 	mov	r17,r5
+    8f9c:	d9800005 	stb	r6,0(sp)
+    8fa0:	3821883a 	mov	r16,r7
+    8fa4:	04000a0e 	bge	zero,r16,8fd0 <print_repeat+0x50>
+    8fa8:	88800117 	ldw	r2,4(r17)
+    8fac:	01c00044 	movi	r7,1
+    8fb0:	d80d883a 	mov	r6,sp
+    8fb4:	880b883a 	mov	r5,r17
+    8fb8:	9009883a 	mov	r4,r18
+    8fbc:	103ee83a 	callr	r2
+    8fc0:	843fffc4 	addi	r16,r16,-1
+    8fc4:	103ff726 	beq	r2,zero,8fa4 <_gp+0xffff6dcc>
+    8fc8:	00bfffc4 	movi	r2,-1
+    8fcc:	00000106 	br	8fd4 <print_repeat+0x54>
+    8fd0:	0005883a 	mov	r2,zero
+    8fd4:	dfc00417 	ldw	ra,16(sp)
+    8fd8:	dc800317 	ldw	r18,12(sp)
+    8fdc:	dc400217 	ldw	r17,8(sp)
+    8fe0:	dc000117 	ldw	r16,4(sp)
+    8fe4:	dec00504 	addi	sp,sp,20
+    8fe8:	f800283a 	ret
+
+00008fec <___svfprintf_internal_r>:
+    8fec:	deffe504 	addi	sp,sp,-108
+    8ff0:	d8c00804 	addi	r3,sp,32
+    8ff4:	ddc01815 	stw	r23,96(sp)
+    8ff8:	dd801715 	stw	r22,92(sp)
+    8ffc:	dd401615 	stw	r21,88(sp)
+    9000:	dd001515 	stw	r20,84(sp)
+    9004:	dcc01415 	stw	r19,80(sp)
+    9008:	dc801315 	stw	r18,76(sp)
+    900c:	dc401215 	stw	r17,72(sp)
+    9010:	dc001115 	stw	r16,68(sp)
+    9014:	dfc01a15 	stw	ra,104(sp)
+    9018:	df001915 	stw	fp,100(sp)
+    901c:	2029883a 	mov	r20,r4
+    9020:	2823883a 	mov	r17,r5
+    9024:	382d883a 	mov	r22,r7
+    9028:	d9800f15 	stw	r6,60(sp)
+    902c:	0021883a 	mov	r16,zero
+    9030:	d8000e15 	stw	zero,56(sp)
+    9034:	d8000a15 	stw	zero,40(sp)
+    9038:	002b883a 	mov	r21,zero
+    903c:	0027883a 	mov	r19,zero
+    9040:	0025883a 	mov	r18,zero
+    9044:	d8000c15 	stw	zero,48(sp)
+    9048:	d8000b15 	stw	zero,44(sp)
+    904c:	002f883a 	mov	r23,zero
+    9050:	d8c00915 	stw	r3,36(sp)
+    9054:	d8c00f17 	ldw	r3,60(sp)
+    9058:	19000003 	ldbu	r4,0(r3)
+    905c:	20803fcc 	andi	r2,r4,255
+    9060:	1080201c 	xori	r2,r2,128
+    9064:	10bfe004 	addi	r2,r2,-128
+    9068:	10011e26 	beq	r2,zero,94e4 <___svfprintf_internal_r+0x4f8>
+    906c:	00c00044 	movi	r3,1
+    9070:	b8c01426 	beq	r23,r3,90c4 <___svfprintf_internal_r+0xd8>
+    9074:	1dc00216 	blt	r3,r23,9080 <___svfprintf_internal_r+0x94>
+    9078:	b8000626 	beq	r23,zero,9094 <___svfprintf_internal_r+0xa8>
+    907c:	00011506 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    9080:	01400084 	movi	r5,2
+    9084:	b9401d26 	beq	r23,r5,90fc <___svfprintf_internal_r+0x110>
+    9088:	014000c4 	movi	r5,3
+    908c:	b9402b26 	beq	r23,r5,913c <___svfprintf_internal_r+0x150>
+    9090:	00011006 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    9094:	01400944 	movi	r5,37
+    9098:	1140fc26 	beq	r2,r5,948c <___svfprintf_internal_r+0x4a0>
+    909c:	88800117 	ldw	r2,4(r17)
+    90a0:	d9000005 	stb	r4,0(sp)
+    90a4:	01c00044 	movi	r7,1
+    90a8:	d80d883a 	mov	r6,sp
+    90ac:	880b883a 	mov	r5,r17
+    90b0:	a009883a 	mov	r4,r20
+    90b4:	103ee83a 	callr	r2
+    90b8:	1000d81e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    90bc:	84000044 	addi	r16,r16,1
+    90c0:	00010406 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    90c4:	01400c04 	movi	r5,48
+    90c8:	1140fa26 	beq	r2,r5,94b4 <___svfprintf_internal_r+0x4c8>
+    90cc:	01400944 	movi	r5,37
+    90d0:	11400a1e 	bne	r2,r5,90fc <___svfprintf_internal_r+0x110>
+    90d4:	d8800005 	stb	r2,0(sp)
+    90d8:	88800117 	ldw	r2,4(r17)
+    90dc:	b80f883a 	mov	r7,r23
+    90e0:	d80d883a 	mov	r6,sp
+    90e4:	880b883a 	mov	r5,r17
+    90e8:	a009883a 	mov	r4,r20
+    90ec:	103ee83a 	callr	r2
+    90f0:	1000ca1e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    90f4:	84000044 	addi	r16,r16,1
+    90f8:	0000f506 	br	94d0 <___svfprintf_internal_r+0x4e4>
+    90fc:	25fff404 	addi	r23,r4,-48
+    9100:	bdc03fcc 	andi	r23,r23,255
+    9104:	00c00244 	movi	r3,9
+    9108:	1dc00936 	bltu	r3,r23,9130 <___svfprintf_internal_r+0x144>
+    910c:	00bfffc4 	movi	r2,-1
+    9110:	90800426 	beq	r18,r2,9124 <___svfprintf_internal_r+0x138>
+    9114:	01400284 	movi	r5,10
+    9118:	9009883a 	mov	r4,r18
+    911c:	0008d440 	call	8d44 <__mulsi3>
+    9120:	00000106 	br	9128 <___svfprintf_internal_r+0x13c>
+    9124:	0005883a 	mov	r2,zero
+    9128:	b8a5883a 	add	r18,r23,r2
+    912c:	0000e206 	br	94b8 <___svfprintf_internal_r+0x4cc>
+    9130:	01400b84 	movi	r5,46
+    9134:	1140e426 	beq	r2,r5,94c8 <___svfprintf_internal_r+0x4dc>
+    9138:	05c00084 	movi	r23,2
+    913c:	213ff404 	addi	r4,r4,-48
+    9140:	27003fcc 	andi	fp,r4,255
+    9144:	00c00244 	movi	r3,9
+    9148:	1f000936 	bltu	r3,fp,9170 <___svfprintf_internal_r+0x184>
+    914c:	00bfffc4 	movi	r2,-1
+    9150:	98800426 	beq	r19,r2,9164 <___svfprintf_internal_r+0x178>
+    9154:	01400284 	movi	r5,10
+    9158:	9809883a 	mov	r4,r19
+    915c:	0008d440 	call	8d44 <__mulsi3>
+    9160:	00000106 	br	9168 <___svfprintf_internal_r+0x17c>
+    9164:	0005883a 	mov	r2,zero
+    9168:	e0a7883a 	add	r19,fp,r2
+    916c:	0000d906 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    9170:	00c01b04 	movi	r3,108
+    9174:	10c0d226 	beq	r2,r3,94c0 <___svfprintf_internal_r+0x4d4>
+    9178:	013fffc4 	movi	r4,-1
+    917c:	99000226 	beq	r19,r4,9188 <___svfprintf_internal_r+0x19c>
+    9180:	d8000b15 	stw	zero,44(sp)
+    9184:	00000106 	br	918c <___svfprintf_internal_r+0x1a0>
+    9188:	04c00044 	movi	r19,1
+    918c:	01001a44 	movi	r4,105
+    9190:	11001626 	beq	r2,r4,91ec <___svfprintf_internal_r+0x200>
+    9194:	20800916 	blt	r4,r2,91bc <___svfprintf_internal_r+0x1d0>
+    9198:	010018c4 	movi	r4,99
+    919c:	11008826 	beq	r2,r4,93c0 <___svfprintf_internal_r+0x3d4>
+    91a0:	01001904 	movi	r4,100
+    91a4:	11001126 	beq	r2,r4,91ec <___svfprintf_internal_r+0x200>
+    91a8:	01001604 	movi	r4,88
+    91ac:	1100c81e 	bne	r2,r4,94d0 <___svfprintf_internal_r+0x4e4>
+    91b0:	00c00044 	movi	r3,1
+    91b4:	d8c00e15 	stw	r3,56(sp)
+    91b8:	00001506 	br	9210 <___svfprintf_internal_r+0x224>
+    91bc:	01001cc4 	movi	r4,115
+    91c0:	11009826 	beq	r2,r4,9424 <___svfprintf_internal_r+0x438>
+    91c4:	20800416 	blt	r4,r2,91d8 <___svfprintf_internal_r+0x1ec>
+    91c8:	01001bc4 	movi	r4,111
+    91cc:	1100c01e 	bne	r2,r4,94d0 <___svfprintf_internal_r+0x4e4>
+    91d0:	05400204 	movi	r21,8
+    91d4:	00000f06 	br	9214 <___svfprintf_internal_r+0x228>
+    91d8:	01001d44 	movi	r4,117
+    91dc:	11000d26 	beq	r2,r4,9214 <___svfprintf_internal_r+0x228>
+    91e0:	01001e04 	movi	r4,120
+    91e4:	11000a26 	beq	r2,r4,9210 <___svfprintf_internal_r+0x224>
+    91e8:	0000b906 	br	94d0 <___svfprintf_internal_r+0x4e4>
+    91ec:	d8c00a17 	ldw	r3,40(sp)
+    91f0:	b7000104 	addi	fp,r22,4
+    91f4:	18000726 	beq	r3,zero,9214 <___svfprintf_internal_r+0x228>
+    91f8:	df000d15 	stw	fp,52(sp)
+    91fc:	b5c00017 	ldw	r23,0(r22)
+    9200:	b800080e 	bge	r23,zero,9224 <___svfprintf_internal_r+0x238>
+    9204:	05efc83a 	sub	r23,zero,r23
+    9208:	02400044 	movi	r9,1
+    920c:	00000606 	br	9228 <___svfprintf_internal_r+0x23c>
+    9210:	05400404 	movi	r21,16
+    9214:	b0c00104 	addi	r3,r22,4
+    9218:	d8c00d15 	stw	r3,52(sp)
+    921c:	b5c00017 	ldw	r23,0(r22)
+    9220:	d8000a15 	stw	zero,40(sp)
+    9224:	0013883a 	mov	r9,zero
+    9228:	d839883a 	mov	fp,sp
+    922c:	b8001726 	beq	r23,zero,928c <___svfprintf_internal_r+0x2a0>
+    9230:	a80b883a 	mov	r5,r21
+    9234:	b809883a 	mov	r4,r23
+    9238:	da401015 	stw	r9,64(sp)
+    923c:	0008c880 	call	8c88 <__udivsi3>
+    9240:	a80b883a 	mov	r5,r21
+    9244:	1009883a 	mov	r4,r2
+    9248:	102d883a 	mov	r22,r2
+    924c:	0008d440 	call	8d44 <__mulsi3>
+    9250:	b885c83a 	sub	r2,r23,r2
+    9254:	00c00244 	movi	r3,9
+    9258:	da401017 	ldw	r9,64(sp)
+    925c:	18800216 	blt	r3,r2,9268 <___svfprintf_internal_r+0x27c>
+    9260:	10800c04 	addi	r2,r2,48
+    9264:	00000506 	br	927c <___svfprintf_internal_r+0x290>
+    9268:	d8c00e17 	ldw	r3,56(sp)
+    926c:	18000226 	beq	r3,zero,9278 <___svfprintf_internal_r+0x28c>
+    9270:	10800dc4 	addi	r2,r2,55
+    9274:	00000106 	br	927c <___svfprintf_internal_r+0x290>
+    9278:	108015c4 	addi	r2,r2,87
+    927c:	e0800005 	stb	r2,0(fp)
+    9280:	b02f883a 	mov	r23,r22
+    9284:	e7000044 	addi	fp,fp,1
+    9288:	003fe806 	br	922c <_gp+0xffff7054>
+    928c:	e6efc83a 	sub	r23,fp,sp
+    9290:	9dc5c83a 	sub	r2,r19,r23
+    9294:	0080090e 	bge	zero,r2,92bc <___svfprintf_internal_r+0x2d0>
+    9298:	e085883a 	add	r2,fp,r2
+    929c:	01400c04 	movi	r5,48
+    92a0:	d8c00917 	ldw	r3,36(sp)
+    92a4:	e009883a 	mov	r4,fp
+    92a8:	e0c0032e 	bgeu	fp,r3,92b8 <___svfprintf_internal_r+0x2cc>
+    92ac:	e7000044 	addi	fp,fp,1
+    92b0:	21400005 	stb	r5,0(r4)
+    92b4:	e0bffa1e 	bne	fp,r2,92a0 <_gp+0xffff70c8>
+    92b8:	e6efc83a 	sub	r23,fp,sp
+    92bc:	d8c00b17 	ldw	r3,44(sp)
+    92c0:	4dd1883a 	add	r8,r9,r23
+    92c4:	922dc83a 	sub	r22,r18,r8
+    92c8:	18001626 	beq	r3,zero,9324 <___svfprintf_internal_r+0x338>
+    92cc:	48000a26 	beq	r9,zero,92f8 <___svfprintf_internal_r+0x30c>
+    92d0:	00800b44 	movi	r2,45
+    92d4:	d8800805 	stb	r2,32(sp)
+    92d8:	88800117 	ldw	r2,4(r17)
+    92dc:	01c00044 	movi	r7,1
+    92e0:	d9800804 	addi	r6,sp,32
+    92e4:	880b883a 	mov	r5,r17
+    92e8:	a009883a 	mov	r4,r20
+    92ec:	103ee83a 	callr	r2
+    92f0:	10004a1e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    92f4:	84000044 	addi	r16,r16,1
+    92f8:	0580070e 	bge	zero,r22,9318 <___svfprintf_internal_r+0x32c>
+    92fc:	b00f883a 	mov	r7,r22
+    9300:	01800c04 	movi	r6,48
+    9304:	880b883a 	mov	r5,r17
+    9308:	a009883a 	mov	r4,r20
+    930c:	0008f800 	call	8f80 <print_repeat>
+    9310:	1000421e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    9314:	85a1883a 	add	r16,r16,r22
+    9318:	e02d883a 	mov	r22,fp
+    931c:	bf2fc83a 	sub	r23,r23,fp
+    9320:	00002006 	br	93a4 <___svfprintf_internal_r+0x3b8>
+    9324:	0580090e 	bge	zero,r22,934c <___svfprintf_internal_r+0x360>
+    9328:	b00f883a 	mov	r7,r22
+    932c:	01800804 	movi	r6,32
+    9330:	880b883a 	mov	r5,r17
+    9334:	a009883a 	mov	r4,r20
+    9338:	da401015 	stw	r9,64(sp)
+    933c:	0008f800 	call	8f80 <print_repeat>
+    9340:	da401017 	ldw	r9,64(sp)
+    9344:	1000351e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    9348:	85a1883a 	add	r16,r16,r22
+    934c:	483ff226 	beq	r9,zero,9318 <_gp+0xffff7140>
+    9350:	00800b44 	movi	r2,45
+    9354:	d8800805 	stb	r2,32(sp)
+    9358:	88800117 	ldw	r2,4(r17)
+    935c:	01c00044 	movi	r7,1
+    9360:	d9800804 	addi	r6,sp,32
+    9364:	880b883a 	mov	r5,r17
+    9368:	a009883a 	mov	r4,r20
+    936c:	103ee83a 	callr	r2
+    9370:	10002a1e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    9374:	84000044 	addi	r16,r16,1
+    9378:	003fe706 	br	9318 <_gp+0xffff7140>
+    937c:	b5bfffc4 	addi	r22,r22,-1
+    9380:	b0800003 	ldbu	r2,0(r22)
+    9384:	01c00044 	movi	r7,1
+    9388:	d9800804 	addi	r6,sp,32
+    938c:	d8800805 	stb	r2,32(sp)
+    9390:	88800117 	ldw	r2,4(r17)
+    9394:	880b883a 	mov	r5,r17
+    9398:	a009883a 	mov	r4,r20
+    939c:	103ee83a 	callr	r2
+    93a0:	10001e1e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    93a4:	8585c83a 	sub	r2,r16,r22
+    93a8:	b5c9883a 	add	r4,r22,r23
+    93ac:	e085883a 	add	r2,fp,r2
+    93b0:	013ff216 	blt	zero,r4,937c <_gp+0xffff71a4>
+    93b4:	1021883a 	mov	r16,r2
+    93b8:	dd800d17 	ldw	r22,52(sp)
+    93bc:	00004406 	br	94d0 <___svfprintf_internal_r+0x4e4>
+    93c0:	00800044 	movi	r2,1
+    93c4:	1480080e 	bge	r2,r18,93e8 <___svfprintf_internal_r+0x3fc>
+    93c8:	95ffffc4 	addi	r23,r18,-1
+    93cc:	b80f883a 	mov	r7,r23
+    93d0:	01800804 	movi	r6,32
+    93d4:	880b883a 	mov	r5,r17
+    93d8:	a009883a 	mov	r4,r20
+    93dc:	0008f800 	call	8f80 <print_repeat>
+    93e0:	10000e1e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    93e4:	85e1883a 	add	r16,r16,r23
+    93e8:	b0800017 	ldw	r2,0(r22)
+    93ec:	01c00044 	movi	r7,1
+    93f0:	d80d883a 	mov	r6,sp
+    93f4:	d8800005 	stb	r2,0(sp)
+    93f8:	88800117 	ldw	r2,4(r17)
+    93fc:	880b883a 	mov	r5,r17
+    9400:	a009883a 	mov	r4,r20
+    9404:	b5c00104 	addi	r23,r22,4
+    9408:	103ee83a 	callr	r2
+    940c:	1000031e 	bne	r2,zero,941c <___svfprintf_internal_r+0x430>
+    9410:	84000044 	addi	r16,r16,1
+    9414:	b82d883a 	mov	r22,r23
+    9418:	00002d06 	br	94d0 <___svfprintf_internal_r+0x4e4>
+    941c:	00bfffc4 	movi	r2,-1
+    9420:	00003106 	br	94e8 <___svfprintf_internal_r+0x4fc>
+    9424:	b5c00017 	ldw	r23,0(r22)
+    9428:	b7000104 	addi	fp,r22,4
+    942c:	b809883a 	mov	r4,r23
+    9430:	0008f640 	call	8f64 <strlen>
+    9434:	9091c83a 	sub	r8,r18,r2
+    9438:	102d883a 	mov	r22,r2
+    943c:	0200090e 	bge	zero,r8,9464 <___svfprintf_internal_r+0x478>
+    9440:	400f883a 	mov	r7,r8
+    9444:	01800804 	movi	r6,32
+    9448:	880b883a 	mov	r5,r17
+    944c:	a009883a 	mov	r4,r20
+    9450:	da001015 	stw	r8,64(sp)
+    9454:	0008f800 	call	8f80 <print_repeat>
+    9458:	da001017 	ldw	r8,64(sp)
+    945c:	103fef1e 	bne	r2,zero,941c <_gp+0xffff7244>
+    9460:	8221883a 	add	r16,r16,r8
+    9464:	88800117 	ldw	r2,4(r17)
+    9468:	b00f883a 	mov	r7,r22
+    946c:	b80d883a 	mov	r6,r23
+    9470:	880b883a 	mov	r5,r17
+    9474:	a009883a 	mov	r4,r20
+    9478:	103ee83a 	callr	r2
+    947c:	103fe71e 	bne	r2,zero,941c <_gp+0xffff7244>
+    9480:	85a1883a 	add	r16,r16,r22
+    9484:	e02d883a 	mov	r22,fp
+    9488:	00001106 	br	94d0 <___svfprintf_internal_r+0x4e4>
+    948c:	00c00044 	movi	r3,1
+    9490:	04ffffc4 	movi	r19,-1
+    9494:	d8000e15 	stw	zero,56(sp)
+    9498:	d8c00a15 	stw	r3,40(sp)
+    949c:	05400284 	movi	r21,10
+    94a0:	9825883a 	mov	r18,r19
+    94a4:	d8000c15 	stw	zero,48(sp)
+    94a8:	d8000b15 	stw	zero,44(sp)
+    94ac:	182f883a 	mov	r23,r3
+    94b0:	00000806 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    94b4:	ddc00b15 	stw	r23,44(sp)
+    94b8:	05c00084 	movi	r23,2
+    94bc:	00000506 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    94c0:	00c00044 	movi	r3,1
+    94c4:	d8c00c15 	stw	r3,48(sp)
+    94c8:	05c000c4 	movi	r23,3
+    94cc:	00000106 	br	94d4 <___svfprintf_internal_r+0x4e8>
+    94d0:	002f883a 	mov	r23,zero
+    94d4:	d8c00f17 	ldw	r3,60(sp)
+    94d8:	18c00044 	addi	r3,r3,1
+    94dc:	d8c00f15 	stw	r3,60(sp)
+    94e0:	003edc06 	br	9054 <_gp+0xffff6e7c>
+    94e4:	8005883a 	mov	r2,r16
+    94e8:	dfc01a17 	ldw	ra,104(sp)
+    94ec:	df001917 	ldw	fp,100(sp)
+    94f0:	ddc01817 	ldw	r23,96(sp)
+    94f4:	dd801717 	ldw	r22,92(sp)
+    94f8:	dd401617 	ldw	r21,88(sp)
+    94fc:	dd001517 	ldw	r20,84(sp)
+    9500:	dcc01417 	ldw	r19,80(sp)
+    9504:	dc801317 	ldw	r18,76(sp)
+    9508:	dc401217 	ldw	r17,72(sp)
+    950c:	dc001117 	ldw	r16,68(sp)
+    9510:	dec01b04 	addi	sp,sp,108
+    9514:	f800283a 	ret
+
+00009518 <__vfprintf_internal_unused>:
+    9518:	00800074 	movhi	r2,1
+    951c:	10a87a04 	addi	r2,r2,-24088
+    9520:	300f883a 	mov	r7,r6
+    9524:	280d883a 	mov	r6,r5
+    9528:	200b883a 	mov	r5,r4
+    952c:	11000017 	ldw	r4,0(r2)
+    9530:	0008fec1 	jmpi	8fec <___svfprintf_internal_r>
+
+00009534 <print_repeat>:
+    9534:	defffb04 	addi	sp,sp,-20
+    9538:	dc800315 	stw	r18,12(sp)
+    953c:	dc400215 	stw	r17,8(sp)
+    9540:	dc000115 	stw	r16,4(sp)
+    9544:	dfc00415 	stw	ra,16(sp)
+    9548:	2025883a 	mov	r18,r4
+    954c:	2823883a 	mov	r17,r5
+    9550:	d9800005 	stb	r6,0(sp)
+    9554:	3821883a 	mov	r16,r7
+    9558:	04000a0e 	bge	zero,r16,9584 <print_repeat+0x50>
+    955c:	88800117 	ldw	r2,4(r17)
+    9560:	01c00044 	movi	r7,1
+    9564:	d80d883a 	mov	r6,sp
+    9568:	880b883a 	mov	r5,r17
+    956c:	9009883a 	mov	r4,r18
+    9570:	103ee83a 	callr	r2
+    9574:	843fffc4 	addi	r16,r16,-1
+    9578:	103ff726 	beq	r2,zero,9558 <_gp+0xffff7380>
+    957c:	00bfffc4 	movi	r2,-1
+    9580:	00000106 	br	9588 <print_repeat+0x54>
+    9584:	0005883a 	mov	r2,zero
+    9588:	dfc00417 	ldw	ra,16(sp)
+    958c:	dc800317 	ldw	r18,12(sp)
+    9590:	dc400217 	ldw	r17,8(sp)
+    9594:	dc000117 	ldw	r16,4(sp)
+    9598:	dec00504 	addi	sp,sp,20
+    959c:	f800283a 	ret
+
+000095a0 <___vfprintf_internal_r>:
+    95a0:	deffe504 	addi	sp,sp,-108
+    95a4:	d8c00804 	addi	r3,sp,32
+    95a8:	ddc01815 	stw	r23,96(sp)
+    95ac:	dd801715 	stw	r22,92(sp)
+    95b0:	dd401615 	stw	r21,88(sp)
+    95b4:	dd001515 	stw	r20,84(sp)
+    95b8:	dcc01415 	stw	r19,80(sp)
+    95bc:	dc801315 	stw	r18,76(sp)
+    95c0:	dc401215 	stw	r17,72(sp)
+    95c4:	dc001115 	stw	r16,68(sp)
+    95c8:	dfc01a15 	stw	ra,104(sp)
+    95cc:	df001915 	stw	fp,100(sp)
+    95d0:	2029883a 	mov	r20,r4
+    95d4:	2823883a 	mov	r17,r5
+    95d8:	382d883a 	mov	r22,r7
+    95dc:	d9800f15 	stw	r6,60(sp)
+    95e0:	0021883a 	mov	r16,zero
+    95e4:	d8000e15 	stw	zero,56(sp)
+    95e8:	d8000a15 	stw	zero,40(sp)
+    95ec:	002b883a 	mov	r21,zero
+    95f0:	0027883a 	mov	r19,zero
+    95f4:	0025883a 	mov	r18,zero
+    95f8:	d8000c15 	stw	zero,48(sp)
+    95fc:	d8000b15 	stw	zero,44(sp)
+    9600:	002f883a 	mov	r23,zero
+    9604:	d8c00915 	stw	r3,36(sp)
+    9608:	d8c00f17 	ldw	r3,60(sp)
+    960c:	19000003 	ldbu	r4,0(r3)
+    9610:	20803fcc 	andi	r2,r4,255
+    9614:	1080201c 	xori	r2,r2,128
+    9618:	10bfe004 	addi	r2,r2,-128
+    961c:	10011e26 	beq	r2,zero,9a98 <___vfprintf_internal_r+0x4f8>
+    9620:	00c00044 	movi	r3,1
+    9624:	b8c01426 	beq	r23,r3,9678 <___vfprintf_internal_r+0xd8>
+    9628:	1dc00216 	blt	r3,r23,9634 <___vfprintf_internal_r+0x94>
+    962c:	b8000626 	beq	r23,zero,9648 <___vfprintf_internal_r+0xa8>
+    9630:	00011506 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9634:	01400084 	movi	r5,2
+    9638:	b9401d26 	beq	r23,r5,96b0 <___vfprintf_internal_r+0x110>
+    963c:	014000c4 	movi	r5,3
+    9640:	b9402b26 	beq	r23,r5,96f0 <___vfprintf_internal_r+0x150>
+    9644:	00011006 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9648:	01400944 	movi	r5,37
+    964c:	1140fc26 	beq	r2,r5,9a40 <___vfprintf_internal_r+0x4a0>
+    9650:	88800117 	ldw	r2,4(r17)
+    9654:	d9000005 	stb	r4,0(sp)
+    9658:	01c00044 	movi	r7,1
+    965c:	d80d883a 	mov	r6,sp
+    9660:	880b883a 	mov	r5,r17
+    9664:	a009883a 	mov	r4,r20
+    9668:	103ee83a 	callr	r2
+    966c:	1000d81e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    9670:	84000044 	addi	r16,r16,1
+    9674:	00010406 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9678:	01400c04 	movi	r5,48
+    967c:	1140fa26 	beq	r2,r5,9a68 <___vfprintf_internal_r+0x4c8>
+    9680:	01400944 	movi	r5,37
+    9684:	11400a1e 	bne	r2,r5,96b0 <___vfprintf_internal_r+0x110>
+    9688:	d8800005 	stb	r2,0(sp)
+    968c:	88800117 	ldw	r2,4(r17)
+    9690:	b80f883a 	mov	r7,r23
+    9694:	d80d883a 	mov	r6,sp
+    9698:	880b883a 	mov	r5,r17
+    969c:	a009883a 	mov	r4,r20
+    96a0:	103ee83a 	callr	r2
+    96a4:	1000ca1e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    96a8:	84000044 	addi	r16,r16,1
+    96ac:	0000f506 	br	9a84 <___vfprintf_internal_r+0x4e4>
+    96b0:	25fff404 	addi	r23,r4,-48
+    96b4:	bdc03fcc 	andi	r23,r23,255
+    96b8:	00c00244 	movi	r3,9
+    96bc:	1dc00936 	bltu	r3,r23,96e4 <___vfprintf_internal_r+0x144>
+    96c0:	00bfffc4 	movi	r2,-1
+    96c4:	90800426 	beq	r18,r2,96d8 <___vfprintf_internal_r+0x138>
+    96c8:	01400284 	movi	r5,10
+    96cc:	9009883a 	mov	r4,r18
+    96d0:	0008d440 	call	8d44 <__mulsi3>
+    96d4:	00000106 	br	96dc <___vfprintf_internal_r+0x13c>
+    96d8:	0005883a 	mov	r2,zero
+    96dc:	b8a5883a 	add	r18,r23,r2
+    96e0:	0000e206 	br	9a6c <___vfprintf_internal_r+0x4cc>
+    96e4:	01400b84 	movi	r5,46
+    96e8:	1140e426 	beq	r2,r5,9a7c <___vfprintf_internal_r+0x4dc>
+    96ec:	05c00084 	movi	r23,2
+    96f0:	213ff404 	addi	r4,r4,-48
+    96f4:	27003fcc 	andi	fp,r4,255
+    96f8:	00c00244 	movi	r3,9
+    96fc:	1f000936 	bltu	r3,fp,9724 <___vfprintf_internal_r+0x184>
+    9700:	00bfffc4 	movi	r2,-1
+    9704:	98800426 	beq	r19,r2,9718 <___vfprintf_internal_r+0x178>
+    9708:	01400284 	movi	r5,10
+    970c:	9809883a 	mov	r4,r19
+    9710:	0008d440 	call	8d44 <__mulsi3>
+    9714:	00000106 	br	971c <___vfprintf_internal_r+0x17c>
+    9718:	0005883a 	mov	r2,zero
+    971c:	e0a7883a 	add	r19,fp,r2
+    9720:	0000d906 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9724:	00c01b04 	movi	r3,108
+    9728:	10c0d226 	beq	r2,r3,9a74 <___vfprintf_internal_r+0x4d4>
+    972c:	013fffc4 	movi	r4,-1
+    9730:	99000226 	beq	r19,r4,973c <___vfprintf_internal_r+0x19c>
+    9734:	d8000b15 	stw	zero,44(sp)
+    9738:	00000106 	br	9740 <___vfprintf_internal_r+0x1a0>
+    973c:	04c00044 	movi	r19,1
+    9740:	01001a44 	movi	r4,105
+    9744:	11001626 	beq	r2,r4,97a0 <___vfprintf_internal_r+0x200>
+    9748:	20800916 	blt	r4,r2,9770 <___vfprintf_internal_r+0x1d0>
+    974c:	010018c4 	movi	r4,99
+    9750:	11008826 	beq	r2,r4,9974 <___vfprintf_internal_r+0x3d4>
+    9754:	01001904 	movi	r4,100
+    9758:	11001126 	beq	r2,r4,97a0 <___vfprintf_internal_r+0x200>
+    975c:	01001604 	movi	r4,88
+    9760:	1100c81e 	bne	r2,r4,9a84 <___vfprintf_internal_r+0x4e4>
+    9764:	00c00044 	movi	r3,1
+    9768:	d8c00e15 	stw	r3,56(sp)
+    976c:	00001506 	br	97c4 <___vfprintf_internal_r+0x224>
+    9770:	01001cc4 	movi	r4,115
+    9774:	11009826 	beq	r2,r4,99d8 <___vfprintf_internal_r+0x438>
+    9778:	20800416 	blt	r4,r2,978c <___vfprintf_internal_r+0x1ec>
+    977c:	01001bc4 	movi	r4,111
+    9780:	1100c01e 	bne	r2,r4,9a84 <___vfprintf_internal_r+0x4e4>
+    9784:	05400204 	movi	r21,8
+    9788:	00000f06 	br	97c8 <___vfprintf_internal_r+0x228>
+    978c:	01001d44 	movi	r4,117
+    9790:	11000d26 	beq	r2,r4,97c8 <___vfprintf_internal_r+0x228>
+    9794:	01001e04 	movi	r4,120
+    9798:	11000a26 	beq	r2,r4,97c4 <___vfprintf_internal_r+0x224>
+    979c:	0000b906 	br	9a84 <___vfprintf_internal_r+0x4e4>
+    97a0:	d8c00a17 	ldw	r3,40(sp)
+    97a4:	b7000104 	addi	fp,r22,4
+    97a8:	18000726 	beq	r3,zero,97c8 <___vfprintf_internal_r+0x228>
+    97ac:	df000d15 	stw	fp,52(sp)
+    97b0:	b5c00017 	ldw	r23,0(r22)
+    97b4:	b800080e 	bge	r23,zero,97d8 <___vfprintf_internal_r+0x238>
+    97b8:	05efc83a 	sub	r23,zero,r23
+    97bc:	02400044 	movi	r9,1
+    97c0:	00000606 	br	97dc <___vfprintf_internal_r+0x23c>
+    97c4:	05400404 	movi	r21,16
+    97c8:	b0c00104 	addi	r3,r22,4
+    97cc:	d8c00d15 	stw	r3,52(sp)
+    97d0:	b5c00017 	ldw	r23,0(r22)
+    97d4:	d8000a15 	stw	zero,40(sp)
+    97d8:	0013883a 	mov	r9,zero
+    97dc:	d839883a 	mov	fp,sp
+    97e0:	b8001726 	beq	r23,zero,9840 <___vfprintf_internal_r+0x2a0>
+    97e4:	a80b883a 	mov	r5,r21
+    97e8:	b809883a 	mov	r4,r23
+    97ec:	da401015 	stw	r9,64(sp)
+    97f0:	0008c880 	call	8c88 <__udivsi3>
+    97f4:	a80b883a 	mov	r5,r21
+    97f8:	1009883a 	mov	r4,r2
+    97fc:	102d883a 	mov	r22,r2
+    9800:	0008d440 	call	8d44 <__mulsi3>
+    9804:	b885c83a 	sub	r2,r23,r2
+    9808:	00c00244 	movi	r3,9
+    980c:	da401017 	ldw	r9,64(sp)
+    9810:	18800216 	blt	r3,r2,981c <___vfprintf_internal_r+0x27c>
+    9814:	10800c04 	addi	r2,r2,48
+    9818:	00000506 	br	9830 <___vfprintf_internal_r+0x290>
+    981c:	d8c00e17 	ldw	r3,56(sp)
+    9820:	18000226 	beq	r3,zero,982c <___vfprintf_internal_r+0x28c>
+    9824:	10800dc4 	addi	r2,r2,55
+    9828:	00000106 	br	9830 <___vfprintf_internal_r+0x290>
+    982c:	108015c4 	addi	r2,r2,87
+    9830:	e0800005 	stb	r2,0(fp)
+    9834:	b02f883a 	mov	r23,r22
+    9838:	e7000044 	addi	fp,fp,1
+    983c:	003fe806 	br	97e0 <_gp+0xffff7608>
+    9840:	e6efc83a 	sub	r23,fp,sp
+    9844:	9dc5c83a 	sub	r2,r19,r23
+    9848:	0080090e 	bge	zero,r2,9870 <___vfprintf_internal_r+0x2d0>
+    984c:	e085883a 	add	r2,fp,r2
+    9850:	01400c04 	movi	r5,48
+    9854:	d8c00917 	ldw	r3,36(sp)
+    9858:	e009883a 	mov	r4,fp
+    985c:	e0c0032e 	bgeu	fp,r3,986c <___vfprintf_internal_r+0x2cc>
+    9860:	e7000044 	addi	fp,fp,1
+    9864:	21400005 	stb	r5,0(r4)
+    9868:	e0bffa1e 	bne	fp,r2,9854 <_gp+0xffff767c>
+    986c:	e6efc83a 	sub	r23,fp,sp
+    9870:	d8c00b17 	ldw	r3,44(sp)
+    9874:	4dd1883a 	add	r8,r9,r23
+    9878:	922dc83a 	sub	r22,r18,r8
+    987c:	18001626 	beq	r3,zero,98d8 <___vfprintf_internal_r+0x338>
+    9880:	48000a26 	beq	r9,zero,98ac <___vfprintf_internal_r+0x30c>
+    9884:	00800b44 	movi	r2,45
+    9888:	d8800805 	stb	r2,32(sp)
+    988c:	88800117 	ldw	r2,4(r17)
+    9890:	01c00044 	movi	r7,1
+    9894:	d9800804 	addi	r6,sp,32
+    9898:	880b883a 	mov	r5,r17
+    989c:	a009883a 	mov	r4,r20
+    98a0:	103ee83a 	callr	r2
+    98a4:	10004a1e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    98a8:	84000044 	addi	r16,r16,1
+    98ac:	0580070e 	bge	zero,r22,98cc <___vfprintf_internal_r+0x32c>
+    98b0:	b00f883a 	mov	r7,r22
+    98b4:	01800c04 	movi	r6,48
+    98b8:	880b883a 	mov	r5,r17
+    98bc:	a009883a 	mov	r4,r20
+    98c0:	00095340 	call	9534 <print_repeat>
+    98c4:	1000421e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    98c8:	85a1883a 	add	r16,r16,r22
+    98cc:	e02d883a 	mov	r22,fp
+    98d0:	bf2fc83a 	sub	r23,r23,fp
+    98d4:	00002006 	br	9958 <___vfprintf_internal_r+0x3b8>
+    98d8:	0580090e 	bge	zero,r22,9900 <___vfprintf_internal_r+0x360>
+    98dc:	b00f883a 	mov	r7,r22
+    98e0:	01800804 	movi	r6,32
+    98e4:	880b883a 	mov	r5,r17
+    98e8:	a009883a 	mov	r4,r20
+    98ec:	da401015 	stw	r9,64(sp)
+    98f0:	00095340 	call	9534 <print_repeat>
+    98f4:	da401017 	ldw	r9,64(sp)
+    98f8:	1000351e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    98fc:	85a1883a 	add	r16,r16,r22
+    9900:	483ff226 	beq	r9,zero,98cc <_gp+0xffff76f4>
+    9904:	00800b44 	movi	r2,45
+    9908:	d8800805 	stb	r2,32(sp)
+    990c:	88800117 	ldw	r2,4(r17)
+    9910:	01c00044 	movi	r7,1
+    9914:	d9800804 	addi	r6,sp,32
+    9918:	880b883a 	mov	r5,r17
+    991c:	a009883a 	mov	r4,r20
+    9920:	103ee83a 	callr	r2
+    9924:	10002a1e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    9928:	84000044 	addi	r16,r16,1
+    992c:	003fe706 	br	98cc <_gp+0xffff76f4>
+    9930:	b5bfffc4 	addi	r22,r22,-1
+    9934:	b0800003 	ldbu	r2,0(r22)
+    9938:	01c00044 	movi	r7,1
+    993c:	d9800804 	addi	r6,sp,32
+    9940:	d8800805 	stb	r2,32(sp)
+    9944:	88800117 	ldw	r2,4(r17)
+    9948:	880b883a 	mov	r5,r17
+    994c:	a009883a 	mov	r4,r20
+    9950:	103ee83a 	callr	r2
+    9954:	10001e1e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    9958:	8585c83a 	sub	r2,r16,r22
+    995c:	b5c9883a 	add	r4,r22,r23
+    9960:	e085883a 	add	r2,fp,r2
+    9964:	013ff216 	blt	zero,r4,9930 <_gp+0xffff7758>
+    9968:	1021883a 	mov	r16,r2
+    996c:	dd800d17 	ldw	r22,52(sp)
+    9970:	00004406 	br	9a84 <___vfprintf_internal_r+0x4e4>
+    9974:	00800044 	movi	r2,1
+    9978:	1480080e 	bge	r2,r18,999c <___vfprintf_internal_r+0x3fc>
+    997c:	95ffffc4 	addi	r23,r18,-1
+    9980:	b80f883a 	mov	r7,r23
+    9984:	01800804 	movi	r6,32
+    9988:	880b883a 	mov	r5,r17
+    998c:	a009883a 	mov	r4,r20
+    9990:	00095340 	call	9534 <print_repeat>
+    9994:	10000e1e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    9998:	85e1883a 	add	r16,r16,r23
+    999c:	b0800017 	ldw	r2,0(r22)
+    99a0:	01c00044 	movi	r7,1
+    99a4:	d80d883a 	mov	r6,sp
+    99a8:	d8800005 	stb	r2,0(sp)
+    99ac:	88800117 	ldw	r2,4(r17)
+    99b0:	880b883a 	mov	r5,r17
+    99b4:	a009883a 	mov	r4,r20
+    99b8:	b5c00104 	addi	r23,r22,4
+    99bc:	103ee83a 	callr	r2
+    99c0:	1000031e 	bne	r2,zero,99d0 <___vfprintf_internal_r+0x430>
+    99c4:	84000044 	addi	r16,r16,1
+    99c8:	b82d883a 	mov	r22,r23
+    99cc:	00002d06 	br	9a84 <___vfprintf_internal_r+0x4e4>
+    99d0:	00bfffc4 	movi	r2,-1
+    99d4:	00003106 	br	9a9c <___vfprintf_internal_r+0x4fc>
+    99d8:	b5c00017 	ldw	r23,0(r22)
+    99dc:	b7000104 	addi	fp,r22,4
+    99e0:	b809883a 	mov	r4,r23
+    99e4:	0008f640 	call	8f64 <strlen>
+    99e8:	9091c83a 	sub	r8,r18,r2
+    99ec:	102d883a 	mov	r22,r2
+    99f0:	0200090e 	bge	zero,r8,9a18 <___vfprintf_internal_r+0x478>
+    99f4:	400f883a 	mov	r7,r8
+    99f8:	01800804 	movi	r6,32
+    99fc:	880b883a 	mov	r5,r17
+    9a00:	a009883a 	mov	r4,r20
+    9a04:	da001015 	stw	r8,64(sp)
+    9a08:	00095340 	call	9534 <print_repeat>
+    9a0c:	da001017 	ldw	r8,64(sp)
+    9a10:	103fef1e 	bne	r2,zero,99d0 <_gp+0xffff77f8>
+    9a14:	8221883a 	add	r16,r16,r8
+    9a18:	88800117 	ldw	r2,4(r17)
+    9a1c:	b00f883a 	mov	r7,r22
+    9a20:	b80d883a 	mov	r6,r23
+    9a24:	880b883a 	mov	r5,r17
+    9a28:	a009883a 	mov	r4,r20
+    9a2c:	103ee83a 	callr	r2
+    9a30:	103fe71e 	bne	r2,zero,99d0 <_gp+0xffff77f8>
+    9a34:	85a1883a 	add	r16,r16,r22
+    9a38:	e02d883a 	mov	r22,fp
+    9a3c:	00001106 	br	9a84 <___vfprintf_internal_r+0x4e4>
+    9a40:	00c00044 	movi	r3,1
+    9a44:	04ffffc4 	movi	r19,-1
+    9a48:	d8000e15 	stw	zero,56(sp)
+    9a4c:	d8c00a15 	stw	r3,40(sp)
+    9a50:	05400284 	movi	r21,10
+    9a54:	9825883a 	mov	r18,r19
+    9a58:	d8000c15 	stw	zero,48(sp)
+    9a5c:	d8000b15 	stw	zero,44(sp)
+    9a60:	182f883a 	mov	r23,r3
+    9a64:	00000806 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9a68:	ddc00b15 	stw	r23,44(sp)
+    9a6c:	05c00084 	movi	r23,2
+    9a70:	00000506 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9a74:	00c00044 	movi	r3,1
+    9a78:	d8c00c15 	stw	r3,48(sp)
+    9a7c:	05c000c4 	movi	r23,3
+    9a80:	00000106 	br	9a88 <___vfprintf_internal_r+0x4e8>
+    9a84:	002f883a 	mov	r23,zero
+    9a88:	d8c00f17 	ldw	r3,60(sp)
+    9a8c:	18c00044 	addi	r3,r3,1
+    9a90:	d8c00f15 	stw	r3,60(sp)
+    9a94:	003edc06 	br	9608 <_gp+0xffff7430>
+    9a98:	8005883a 	mov	r2,r16
+    9a9c:	dfc01a17 	ldw	ra,104(sp)
+    9aa0:	df001917 	ldw	fp,100(sp)
+    9aa4:	ddc01817 	ldw	r23,96(sp)
+    9aa8:	dd801717 	ldw	r22,92(sp)
+    9aac:	dd401617 	ldw	r21,88(sp)
+    9ab0:	dd001517 	ldw	r20,84(sp)
+    9ab4:	dcc01417 	ldw	r19,80(sp)
+    9ab8:	dc801317 	ldw	r18,76(sp)
+    9abc:	dc401217 	ldw	r17,72(sp)
+    9ac0:	dc001117 	ldw	r16,68(sp)
+    9ac4:	dec01b04 	addi	sp,sp,108
+    9ac8:	f800283a 	ret
+
+00009acc <__vfprintf_internal>:
+    9acc:	00800074 	movhi	r2,1
+    9ad0:	10a87a04 	addi	r2,r2,-24088
+    9ad4:	300f883a 	mov	r7,r6
+    9ad8:	280d883a 	mov	r6,r5
+    9adc:	200b883a 	mov	r5,r4
+    9ae0:	11000017 	ldw	r4,0(r2)
+    9ae4:	00095a01 	jmpi	95a0 <___vfprintf_internal_r>
+
+00009ae8 <__sfvwrite_small_dev>:
+    9ae8:	2880000b 	ldhu	r2,0(r5)
+    9aec:	1080020c 	andi	r2,r2,8
+    9af0:	10002126 	beq	r2,zero,9b78 <__sfvwrite_small_dev+0x90>
+    9af4:	2880008f 	ldh	r2,2(r5)
+    9af8:	defffa04 	addi	sp,sp,-24
+    9afc:	dc000015 	stw	r16,0(sp)
+    9b00:	dfc00515 	stw	ra,20(sp)
+    9b04:	dd000415 	stw	r20,16(sp)
+    9b08:	dcc00315 	stw	r19,12(sp)
+    9b0c:	dc800215 	stw	r18,8(sp)
+    9b10:	dc400115 	stw	r17,4(sp)
+    9b14:	2821883a 	mov	r16,r5
+    9b18:	10001216 	blt	r2,zero,9b64 <__sfvwrite_small_dev+0x7c>
+    9b1c:	2027883a 	mov	r19,r4
+    9b20:	3025883a 	mov	r18,r6
+    9b24:	3823883a 	mov	r17,r7
+    9b28:	05010004 	movi	r20,1024
+    9b2c:	04400b0e 	bge	zero,r17,9b5c <__sfvwrite_small_dev+0x74>
+    9b30:	880f883a 	mov	r7,r17
+    9b34:	a440010e 	bge	r20,r17,9b3c <__sfvwrite_small_dev+0x54>
+    9b38:	01c10004 	movi	r7,1024
+    9b3c:	8140008f 	ldh	r5,2(r16)
+    9b40:	900d883a 	mov	r6,r18
+    9b44:	9809883a 	mov	r4,r19
+    9b48:	0009ca80 	call	9ca8 <_write_r>
+    9b4c:	0080050e 	bge	zero,r2,9b64 <__sfvwrite_small_dev+0x7c>
+    9b50:	88a3c83a 	sub	r17,r17,r2
+    9b54:	90a5883a 	add	r18,r18,r2
+    9b58:	003ff406 	br	9b2c <_gp+0xffff7954>
+    9b5c:	0005883a 	mov	r2,zero
+    9b60:	00000706 	br	9b80 <__sfvwrite_small_dev+0x98>
+    9b64:	8080000b 	ldhu	r2,0(r16)
+    9b68:	10801014 	ori	r2,r2,64
+    9b6c:	8080000d 	sth	r2,0(r16)
+    9b70:	00bfffc4 	movi	r2,-1
+    9b74:	00000206 	br	9b80 <__sfvwrite_small_dev+0x98>
+    9b78:	00bfffc4 	movi	r2,-1
+    9b7c:	f800283a 	ret
+    9b80:	dfc00517 	ldw	ra,20(sp)
+    9b84:	dd000417 	ldw	r20,16(sp)
+    9b88:	dcc00317 	ldw	r19,12(sp)
+    9b8c:	dc800217 	ldw	r18,8(sp)
+    9b90:	dc400117 	ldw	r17,4(sp)
+    9b94:	dc000017 	ldw	r16,0(sp)
+    9b98:	dec00604 	addi	sp,sp,24
+    9b9c:	f800283a 	ret
+
+00009ba0 <__sfvwrite_small_str>:
+    9ba0:	2880000b 	ldhu	r2,0(r5)
+    9ba4:	10c0020c 	andi	r3,r2,8
+    9ba8:	18002026 	beq	r3,zero,9c2c <__sfvwrite_small_str+0x8c>
+    9bac:	28c0008f 	ldh	r3,2(r5)
+    9bb0:	defffd04 	addi	sp,sp,-12
+    9bb4:	dc000015 	stw	r16,0(sp)
+    9bb8:	dfc00215 	stw	ra,8(sp)
+    9bbc:	dc400115 	stw	r17,4(sp)
+    9bc0:	2821883a 	mov	r16,r5
+    9bc4:	1800150e 	bge	r3,zero,9c1c <__sfvwrite_small_str+0x7c>
+    9bc8:	10c0800c 	andi	r3,r2,512
+    9bcc:	18001326 	beq	r3,zero,9c1c <__sfvwrite_small_str+0x7c>
+    9bd0:	2c400517 	ldw	r17,20(r5)
+    9bd4:	89c0030e 	bge	r17,r7,9be4 <__sfvwrite_small_str+0x44>
+    9bd8:	10c0200c 	andi	r3,r2,128
+    9bdc:	18000326 	beq	r3,zero,9bec <__sfvwrite_small_str+0x4c>
+    9be0:	00000e06 	br	9c1c <__sfvwrite_small_str+0x7c>
+    9be4:	3c40010e 	bge	r7,r17,9bec <__sfvwrite_small_str+0x4c>
+    9be8:	3823883a 	mov	r17,r7
+    9bec:	81000417 	ldw	r4,16(r16)
+    9bf0:	300b883a 	mov	r5,r6
+    9bf4:	880d883a 	mov	r6,r17
+    9bf8:	0009c480 	call	9c48 <memmove>
+    9bfc:	80800517 	ldw	r2,20(r16)
+    9c00:	1445c83a 	sub	r2,r2,r17
+    9c04:	80800515 	stw	r2,20(r16)
+    9c08:	80800417 	ldw	r2,16(r16)
+    9c0c:	1463883a 	add	r17,r2,r17
+    9c10:	84400415 	stw	r17,16(r16)
+    9c14:	0005883a 	mov	r2,zero
+    9c18:	00000606 	br	9c34 <__sfvwrite_small_str+0x94>
+    9c1c:	10801014 	ori	r2,r2,64
+    9c20:	8080000d 	sth	r2,0(r16)
+    9c24:	00bfffc4 	movi	r2,-1
+    9c28:	00000206 	br	9c34 <__sfvwrite_small_str+0x94>
+    9c2c:	00bfffc4 	movi	r2,-1
+    9c30:	f800283a 	ret
+    9c34:	dfc00217 	ldw	ra,8(sp)
+    9c38:	dc400117 	ldw	r17,4(sp)
+    9c3c:	dc000017 	ldw	r16,0(sp)
+    9c40:	dec00304 	addi	sp,sp,12
+    9c44:	f800283a 	ret
+
+00009c48 <memmove>:
+    9c48:	2005883a 	mov	r2,r4
+    9c4c:	218f883a 	add	r7,r4,r6
+    9c50:	29000236 	bltu	r5,r4,9c5c <memmove+0x14>
+    9c54:	1007883a 	mov	r3,r2
+    9c58:	00000c06 	br	9c8c <memmove+0x44>
+    9c5c:	2987883a 	add	r3,r5,r6
+    9c60:	20fffc2e 	bgeu	r4,r3,9c54 <_gp+0xffff7a7c>
+    9c64:	380b883a 	mov	r5,r7
+    9c68:	30cdc83a 	sub	r6,r6,r3
+    9c6c:	1989883a 	add	r4,r3,r6
+    9c70:	20000526 	beq	r4,zero,9c88 <memmove+0x40>
+    9c74:	18ffffc4 	addi	r3,r3,-1
+    9c78:	19000003 	ldbu	r4,0(r3)
+    9c7c:	297fffc4 	addi	r5,r5,-1
+    9c80:	29000005 	stb	r4,0(r5)
+    9c84:	003ff906 	br	9c6c <_gp+0xffff7a94>
+    9c88:	f800283a 	ret
+    9c8c:	19c00526 	beq	r3,r7,9ca4 <memmove+0x5c>
+    9c90:	29000003 	ldbu	r4,0(r5)
+    9c94:	18c00044 	addi	r3,r3,1
+    9c98:	29400044 	addi	r5,r5,1
+    9c9c:	193fffc5 	stb	r4,-1(r3)
+    9ca0:	003ffa06 	br	9c8c <_gp+0xffff7ab4>
+    9ca4:	f800283a 	ret
+
+00009ca8 <_write_r>:
+    9ca8:	defffd04 	addi	sp,sp,-12
+    9cac:	dc000015 	stw	r16,0(sp)
+    9cb0:	04000074 	movhi	r16,1
+    9cb4:	dc400115 	stw	r17,4(sp)
+    9cb8:	8428c004 	addi	r16,r16,-23808
+    9cbc:	2023883a 	mov	r17,r4
+    9cc0:	2809883a 	mov	r4,r5
+    9cc4:	300b883a 	mov	r5,r6
+    9cc8:	380d883a 	mov	r6,r7
+    9ccc:	dfc00215 	stw	ra,8(sp)
+    9cd0:	80000015 	stw	zero,0(r16)
+    9cd4:	0009e0c0 	call	9e0c <write>
+    9cd8:	00ffffc4 	movi	r3,-1
+    9cdc:	10c0031e 	bne	r2,r3,9cec <_write_r+0x44>
+    9ce0:	80c00017 	ldw	r3,0(r16)
+    9ce4:	18000126 	beq	r3,zero,9cec <_write_r+0x44>
+    9ce8:	88c00015 	stw	r3,0(r17)
+    9cec:	dfc00217 	ldw	ra,8(sp)
+    9cf0:	dc400117 	ldw	r17,4(sp)
+    9cf4:	dc000017 	ldw	r16,0(sp)
+    9cf8:	dec00304 	addi	sp,sp,12
+    9cfc:	f800283a 	ret
+
+00009d00 <alt_load>:
+ * there is no bootloader, so this application is responsible for loading to
+ * RAM any sections that are required.
+ */  
+
+void alt_load (void)
+{
+    9d00:	deffff04 	addi	sp,sp,-4
+    9d04:	01000074 	movhi	r4,1
+    9d08:	01400074 	movhi	r5,1
+    9d0c:	dfc00015 	stw	ra,0(sp)
+    9d10:	21283e04 	addi	r4,r4,-24328
+    9d14:	29687d04 	addi	r5,r5,-24076
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    9d18:	2140061e 	bne	r4,r5,9d34 <alt_load+0x34>
+    9d1c:	01000074 	movhi	r4,1
+    9d20:	01400074 	movhi	r5,1
+    9d24:	21200804 	addi	r4,r4,-32736
+    9d28:	29600804 	addi	r5,r5,-32736
+    9d2c:	2140121e 	bne	r4,r5,9d78 <alt_load+0x78>
+    9d30:	00000b06 	br	9d60 <alt_load+0x60>
+    9d34:	00c00074 	movhi	r3,1
+    9d38:	18e87d04 	addi	r3,r3,-24076
+    9d3c:	1907c83a 	sub	r3,r3,r4
+    9d40:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    9d44:	10fff526 	beq	r2,r3,9d1c <_gp+0xffff7b44>
+    {
+      *to++ = *from++;
+    9d48:	114f883a 	add	r7,r2,r5
+    9d4c:	39c00017 	ldw	r7,0(r7)
+    9d50:	110d883a 	add	r6,r2,r4
+    9d54:	10800104 	addi	r2,r2,4
+    9d58:	31c00015 	stw	r7,0(r6)
+    9d5c:	003ff906 	br	9d44 <_gp+0xffff7b6c>
+    9d60:	01000074 	movhi	r4,1
+    9d64:	01400074 	movhi	r5,1
+    9d68:	2127b504 	addi	r4,r4,-24876
+    9d6c:	2967b504 	addi	r5,r5,-24876
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    9d70:	2140101e 	bne	r4,r5,9db4 <alt_load+0xb4>
+    9d74:	00000b06 	br	9da4 <alt_load+0xa4>
+    9d78:	00c00074 	movhi	r3,1
+    9d7c:	18e00804 	addi	r3,r3,-32736
+    9d80:	1907c83a 	sub	r3,r3,r4
+    9d84:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    9d88:	10fff526 	beq	r2,r3,9d60 <_gp+0xffff7b88>
+    {
+      *to++ = *from++;
+    9d8c:	114f883a 	add	r7,r2,r5
+    9d90:	39c00017 	ldw	r7,0(r7)
+    9d94:	110d883a 	add	r6,r2,r4
+    9d98:	10800104 	addi	r2,r2,4
+    9d9c:	31c00015 	stw	r7,0(r6)
+    9da0:	003ff906 	br	9d88 <_gp+0xffff7bb0>
+  
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+    9da4:	0009ec40 	call	9ec4 <alt_dcache_flush_all>
+  alt_icache_flush_all();
+}
+    9da8:	dfc00017 	ldw	ra,0(sp)
+    9dac:	dec00104 	addi	sp,sp,4
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+  alt_icache_flush_all();
+    9db0:	0009ec81 	jmpi	9ec8 <alt_icache_flush_all>
+    9db4:	00c00074 	movhi	r3,1
+    9db8:	18e83e04 	addi	r3,r3,-24328
+    9dbc:	1907c83a 	sub	r3,r3,r4
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    9dc0:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    9dc4:	18bff726 	beq	r3,r2,9da4 <_gp+0xffff7bcc>
+    {
+      *to++ = *from++;
+    9dc8:	114f883a 	add	r7,r2,r5
+    9dcc:	39c00017 	ldw	r7,0(r7)
+    9dd0:	110d883a 	add	r6,r2,r4
+    9dd4:	10800104 	addi	r2,r2,4
+    9dd8:	31c00015 	stw	r7,0(r6)
+    9ddc:	003ff906 	br	9dc4 <_gp+0xffff7bec>
+
+00009de0 <alt_main>:
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+    9de0:	deffff04 	addi	sp,sp,-4
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+    9de4:	0009883a 	mov	r4,zero
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+    9de8:	dfc00015 	stw	ra,0(sp)
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+    9dec:	0009e6c0 	call	9e6c <alt_irq_init>
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done OS Init, calling alt_sem_create.\r\n");
+  ALT_SEM_CREATE (&alt_fd_list_lock, 1);
+
+  /* Initialize the device drivers/software components. */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling alt_sys_init.\r\n");
+  alt_sys_init();
+    9df0:	0009e8c0 	call	9e8c <alt_sys_init>
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+    9df4:	d1a04b17 	ldw	r6,-32468(gp)
+    9df8:	d1604c17 	ldw	r5,-32464(gp)
+    9dfc:	d1204d17 	ldw	r4,-32460(gp)
+  close(STDOUT_FILENO);
+  exit (result);
+#endif
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] After main - we should not be here?.\r\n");
+}
+    9e00:	dfc00017 	ldw	ra,0(sp)
+    9e04:	dec00104 	addi	sp,sp,4
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+    9e08:	00083a41 	jmpi	83a4 <main>
+
+00009e0c <write>:
+#if !defined(ALT_STDOUT_PRESENT) && !defined(ALT_STDERR_PRESENT)
+    /* Generate a link time warning, should this function ever be called. */
+    ALT_STUB_WARNING(write);
+#endif
+
+    switch (file) {
+    9e0c:	00800044 	movi	r2,1
+    9e10:	20800226 	beq	r4,r2,9e1c <write+0x10>
+    9e14:	00800084 	movi	r2,2
+    9e18:	2080041e 	bne	r4,r2,9e2c <write+0x20>
+    case 1: /* stdout file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, ptr, len, 0);
+#endif /* ALT_STDOUT_PRESENT */
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+    9e1c:	01000074 	movhi	r4,1
+    9e20:	000f883a 	mov	r7,zero
+    9e24:	21287b04 	addi	r4,r4,-24084
+    9e28:	0009e901 	jmpi	9e90 <altera_avalon_jtag_uart_write>
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+  return ((alt_errno) ? alt_errno() : &errno);
+    9e2c:	d0a00617 	ldw	r2,-32744(gp)
+    9e30:	10000926 	beq	r2,zero,9e58 <write+0x4c>
+ * Provide minimal version that just writes to the stdout/stderr devices
+ * when provided.
+ */
+
+int ALT_WRITE (int file, const void *ptr, size_t len)
+{
+    9e34:	deffff04 	addi	sp,sp,-4
+    9e38:	dfc00015 	stw	ra,0(sp)
+    9e3c:	103ee83a 	callr	r2
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+    9e40:	00c01444 	movi	r3,81
+    9e44:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+    9e48:	00bfffc4 	movi	r2,-1
+    9e4c:	dfc00017 	ldw	ra,0(sp)
+    9e50:	dec00104 	addi	sp,sp,4
+    9e54:	f800283a 	ret
+    9e58:	d0a04a04 	addi	r2,gp,-32472
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+    9e5c:	00c01444 	movi	r3,81
+    9e60:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+    9e64:	00bfffc4 	movi	r2,-1
+    9e68:	f800283a 	ret
+
+00009e6c <alt_irq_init>:
+ * The "base" parameter is ignored and only
+ * present for backwards-compatibility.
+ */
+
+void alt_irq_init ( const void* base )
+{
+    9e6c:	deffff04 	addi	sp,sp,-4
+    9e70:	dfc00015 	stw	ra,0(sp)
+    ALTERA_NIOS2_GEN2_IRQ_INIT ( NIOS2_GEN2_0, nios2_gen2_0);
+    9e74:	0009ecc0 	call	9ecc <altera_nios2_gen2_irq_init>
+ * alt_irq_cpu_enable_interrupts() enables the CPU to start taking interrupts.
+ */
+static ALT_INLINE void ALT_ALWAYS_INLINE 
+       alt_irq_cpu_enable_interrupts (void)
+{
+    NIOS2_WRITE_STATUS(NIOS2_STATUS_PIE_MSK
+    9e78:	00800044 	movi	r2,1
+    9e7c:	1001703a 	wrctl	status,r2
+    alt_irq_cpu_enable_interrupts();
+}
+    9e80:	dfc00017 	ldw	ra,0(sp)
+    9e84:	dec00104 	addi	sp,sp,4
+    9e88:	f800283a 	ret
+
+00009e8c <alt_sys_init>:
+ * Initialize the non-interrupt controller devices.
+ * Called after alt_irq_init().
+ */
+
+void alt_sys_init( void )
+{
+    9e8c:	f800283a 	ret
+
+00009e90 <altera_avalon_jtag_uart_write>:
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+  unsigned int base = sp->base;
+    9e90:	21000017 	ldw	r4,0(r4)
+ * one FIFOs worth of data.  But you said you didn't want to use interrupts :-)
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+    9e94:	3005883a 	mov	r2,r6
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+    9e98:	298d883a 	add	r6,r5,r6
+
+  while (ptr < end)
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+    9e9c:	21c00104 	addi	r7,r4,4
+{
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+
+  while (ptr < end)
+    9ea0:	2980072e 	bgeu	r5,r6,9ec0 <altera_avalon_jtag_uart_write+0x30>
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+    9ea4:	38c00037 	ldwio	r3,0(r7)
+    9ea8:	18ffffec 	andhi	r3,r3,65535
+    9eac:	183ffc26 	beq	r3,zero,9ea0 <_gp+0xffff7cc8>
+      IOWR_ALTERA_AVALON_JTAG_UART_DATA(base, *ptr++);
+    9eb0:	28c00007 	ldb	r3,0(r5)
+    9eb4:	20c00035 	stwio	r3,0(r4)
+    9eb8:	29400044 	addi	r5,r5,1
+    9ebc:	003ff806 	br	9ea0 <_gp+0xffff7cc8>
+
+  return count;
+}
+    9ec0:	f800283a 	ret
+
+00009ec4 <alt_dcache_flush_all>:
+/*
+ * alt_dcache_flush_all() is called to flush the entire data cache.
+ */
+
+void alt_dcache_flush_all (void)
+{
+    9ec4:	f800283a 	ret
+
+00009ec8 <alt_icache_flush_all>:
+/*
+ * alt_icache_flush_all() is called to flush the entire instruction cache.
+ */
+
+void alt_icache_flush_all (void)
+{
+    9ec8:	f800283a 	ret
+
+00009ecc <altera_nios2_gen2_irq_init>:
+ * To initialize the internal interrupt controller, just clear the IENABLE
+ * register so that all possible IRQs are disabled.
+ */
+void altera_nios2_gen2_irq_init(void) 
+{
+    NIOS2_WRITE_IENABLE(0);
+    9ecc:	000170fa 	wrctl	ienable,zero
+    9ed0:	f800283a 	ret

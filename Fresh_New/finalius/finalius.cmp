@@ -1,0 +1,13 @@
+	component finalius is
+		port (
+			clk_clk                  : in  std_logic                     := 'X';             -- clk
+			columns_export           : out std_logic_vector(11 downto 0);                    -- export
+			direction_buttons_export : in  std_logic_vector(3 downto 0)  := (others => 'X'); -- export
+			lcd_pins_export          : out std_logic_vector(3 downto 0);                     -- export
+			reset_reset_n            : in  std_logic                     := 'X';             -- reset_n
+			reset_button_export      : in  std_logic                     := 'X';             -- export
+			rest_pins_export         : out std_logic_vector(2 downto 0);                     -- export
+			rows_export              : out std_logic_vector(7 downto 0)                      -- export
+		);
+	end component finalius;
+

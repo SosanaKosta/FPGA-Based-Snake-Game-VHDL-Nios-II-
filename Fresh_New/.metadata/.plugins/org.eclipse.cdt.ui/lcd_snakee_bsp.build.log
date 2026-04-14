@@ -1,0 +1,6 @@
+21:57:38 **** Clean-only build of configuration Nios II for project lcd_snakee_bsp ****
+make clean 
+[BSP clean complete]
+
+21:57:38 Build Finished (took 468ms)
+

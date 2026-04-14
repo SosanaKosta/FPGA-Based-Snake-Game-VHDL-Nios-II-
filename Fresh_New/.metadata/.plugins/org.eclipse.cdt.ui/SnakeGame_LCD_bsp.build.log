@@ -1,0 +1,6 @@
+22:14:59 **** Clean-only build of configuration Nios II for project SnakeGame_LCD_bsp ****
+make clean 
+[BSP clean complete]
+
+22:15:00 Build Finished (took 349ms)
+
